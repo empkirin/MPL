@@ -19,6 +19,12 @@ See [`include/mpl/Version.hpp`](include/mpl/Version.hpp) for the authoritative v
   16, with regression test
   `FunctionDeepCallChainReportsLimitWithoutStackOverflow` covering 20/64/256-level
   chains. See `docs/technical-debt.md` TD-54.
+- **Desktop packaging refuses a Debug compiler.** `web/scripts/prepare-tauri.ps1`
+  used to fall back to `build\Debug\mplc.exe` when no Release build existed. Because
+  the installer bundles that binary, the shipped Studio could not compile anything on
+  a machine without the Visual C++ debug runtime (`MSVCP140D`, `ucrtbased`). The
+  script now requires a Release compiler, accepts an explicit `MPLC_BIN` override,
+  and rejects binaries that reference the debug CRT.
 - **Reproducible builds from a fresh checkout.** A clean `git archive` export failed
   7 golden tests that pass in the original working tree, for three separate reasons,
   all now fixed: `tests/golden/**` was line-ending converted to CRLF (now `-text`);
