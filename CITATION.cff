@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use MPL or the UTPMP theory in academic work, please cite the software record and the manuscript."
+title: "MPL: Music Production Language"
+abstract: >-
+  MPL is a typed, deterministic, compilable domain-specific language for music
+  production. A score declares music objects, exact rational timing, relationships,
+  automation and a signal graph; the mplc compiler lowers it through a multi-level
+  intermediate representation and renders MIDI and 48 kHz WAV without a DAW. The
+  accompanying Unified Theory of Programmable Music Production (UTPMP) formalises
+  the representation and verification model that MPL is used to test.
+authors:
+  - alias: "lcr-yeyan"
+    name-particle: ""
+version: "0.5.0-beta"
+date-released: "2026-12-06"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/lcr-yeyan/MPL"
+url: "https://github.com/lcr-yeyan/MPL"
+keywords:
+  - music programming language
+  - domain-specific language
+  - algorithmic composition
+  - music compiler
+  - semantic fidelity
+  - human-AI co-creation
+  - music representation
+preferred-citation:
+  type: manuscript
+  title: "Unified Theory of Programmable Music Production"
+  authors:
+    - alias: "lcr-yeyan"
+  year: 2026
+  status: "preprint"
+  license: CC-BY-4.0
+  url: "https://github.com/lcr-yeyan/MPL/blob/main/docs/papers/UTPMP-technical-report.docx"
+  notes: >-
+    Technical report / preprint, not peer reviewed. Formal framework covering musical
+    algebra, structure identity, time evolution, relations and constraint solving,
+    compilation fidelity, knowledge reuse, description complexity and perceptual
+    semantics, with the MPL reference implementation used as evidence.
+references:
+  - type: software
+    title: "MPL Standard Library"
+    version: "0.4.0"
+    license: GPL-3.0-or-later
+  - type: software
+    title: "MPL Studio"
+    version: "0.1.0"
+    license: GPL-3.0-or-later
+    url: "https://github.com/lcr-yeyan/MPL/tree/main/web"

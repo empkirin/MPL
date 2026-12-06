@@ -1,0 +1,433 @@
+/*
+ * Motion details adapted from UI Moments (MIT), https://github.com/guanmo-ai/ui-moments
+ * Leaf Tabs, Ink Switch, Download Ring, Copy Button, Hold to Confirm and Code Shake.
+ * The originals are standalone HTML; these are React/CSS adaptations for MPL Studio.
+ */
+
+:root {
+  --ui-spring: cubic-bezier(0.3, 1.45, 0.5, 1);
+  --ui-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Leaf Tabs ---------------------------------------------------------------- */
+.leaf-tabs {
+  --leaf-index: 0;
+  --leaf-count: 4;
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 0;
+  margin: 6px 8px 7px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--surface-soft);
+  perspective: 320px;
+  isolation: isolate;
+}
+
+.leaf-tabs__leaf {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  left: 3px;
+  z-index: 0;
+  width: calc((100% - 6px) / var(--leaf-count));
+  border: 1px solid color-mix(in srgb, var(--line-strong) 70%, transparent);
+  border-radius: 8px;
+  background: var(--surface-raised);
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--bg-deep) 45%, transparent);
+  transform: translateX(calc(var(--leaf-index) * 100%));
+  transition: transform 440ms var(--ui-spring);
+}
+
+.leaf-tabs__leaf::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  border-radius: inherit;
+  background: linear-gradient(105deg, transparent 20%, color-mix(in srgb, #fff 24%, transparent) 48%, transparent 70%);
+  opacity: 0;
+  transition: opacity 240ms ease;
+}
+
+.leaf-tabs[data-moving='true'] .leaf-tabs__leaf::after {
+  opacity: 1;
+}
+
+.leaf-tabs [role='tab'] {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  height: 30px;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-faint);
+  font-size: 9px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 220ms ease;
+}
+
+.leaf-tabs [role='tab']:hover {
+  color: var(--text-soft);
+}
+
+.leaf-tabs [role='tab'][aria-selected='true'] {
+  color: var(--text);
+  font-weight: 650;
+}
+
+.leaf-tabs [role='tab']:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.leaf-tabs [role='tab'] svg {
+  flex: none;
+  opacity: 0.76;
+}
+
+.leaf-tabs [role='tab'][aria-selected='true'] svg {
+  color: var(--accent);
+  opacity: 1;
+}
+
+.leaf-tabs__count {
+  min-width: 12px;
+  color: var(--text-faint);
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 7.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.leaf-tabs [role='tab'][aria-selected='true'] .leaf-tabs__count {
+  color: var(--text-soft);
+}
+
+.leaf-tabs__count--alert {
+  color: var(--danger);
+}
+
+/* Ink Switch --------------------------------------------------------------- */
+.ink-switch {
+  position: relative;
+  width: 42px;
+  height: 24px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface-soft);
+  overflow: hidden;
+  isolation: isolate;
+  transition: border-color 180ms ease;
+}
+
+.ink-switch:hover {
+  border-color: var(--line-strong);
+}
+
+.ink-switch__fill {
+  position: absolute;
+  inset: 0;
+  background: var(--accent);
+  clip-path: circle(0 at 12px 50%);
+  transition: clip-path 520ms var(--ui-ease);
+}
+
+.ink-switch[aria-checked='true'] .ink-switch__fill {
+  clip-path: circle(42px at 30px 50%);
+}
+
+.ink-switch__knob {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--surface-raised);
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--bg-deep) 50%, transparent);
+  transition: translate 440ms var(--ui-spring), scale 180ms ease;
+}
+
+.ink-switch__knob::after {
+  position: absolute;
+  inset: 5px;
+  content: '';
+  border-radius: 50%;
+  background: var(--text-faint);
+  transition: scale 300ms var(--ui-spring) 130ms, opacity 180ms ease;
+}
+
+.ink-switch[aria-checked='true'] .ink-switch__knob {
+  translate: 18px 0;
+}
+
+.ink-switch[aria-checked='true'] .ink-switch__knob::after {
+  opacity: 0;
+  scale: 0;
+  transition-delay: 0ms;
+}
+
+.ink-switch:active .ink-switch__knob {
+  scale: 0.9;
+}
+
+.ink-switch:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Download Ring ------------------------------------------------------------ */
+.download-ring {
+  --ring-progress: 0;
+  position: relative;
+  display: inline-flex;
+  height: 30px;
+  min-width: 64px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface-raised);
+  color: var(--text-soft);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  overflow: hidden;
+  transition: width 420ms var(--ui-spring), min-width 420ms var(--ui-spring),
+    padding 420ms var(--ui-spring), color 200ms ease, background 200ms ease,
+    border-color 200ms ease, scale 200ms var(--ui-spring);
+}
+
+.download-ring:hover:not(:disabled) {
+  border-color: var(--line-strong);
+  color: var(--text);
+}
+
+.download-ring:active:not(:disabled) {
+  scale: 0.96;
+}
+
+.download-ring:disabled {
+  cursor: default;
+  opacity: 0.38;
+}
+
+.download-ring[data-state='loading'],
+.download-ring[data-state='done'] {
+  width: 34px;
+  min-width: 34px;
+  padding: 0;
+}
+
+.download-ring[data-state='done'] {
+  border-color: color-mix(in srgb, var(--success) 48%, var(--line));
+  background: color-mix(in srgb, var(--success) 12%, var(--surface-raised));
+  color: var(--success);
+}
+
+.download-ring__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  transition: opacity 150ms ease;
+}
+
+.download-ring[data-state='loading'] .download-ring__label,
+.download-ring[data-state='done'] .download-ring__label {
+  opacity: 0;
+}
+
+.download-ring__ring {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  rotate: -90deg;
+  opacity: 0;
+  transition: opacity 160ms ease;
+}
+
+.download-ring[data-state='loading'] .download-ring__ring {
+  opacity: 1;
+}
+
+.download-ring__ring circle {
+  fill: none;
+  stroke-width: 2.6;
+}
+
+.download-ring__ring .track {
+  stroke: var(--line-strong);
+}
+
+.download-ring__ring .bar {
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-dasharray: 56.5;
+  stroke-dashoffset: calc(56.5 * (1 - var(--ring-progress)));
+  transition: stroke-dashoffset 180ms linear;
+}
+
+.download-ring__check {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  opacity: 0;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-dasharray: 16;
+  stroke-dashoffset: 16;
+}
+
+.download-ring[data-state='done'] .download-ring__check {
+  opacity: 1;
+  stroke-dashoffset: 0;
+  transition: opacity 120ms ease, stroke-dashoffset 300ms var(--ui-ease) 60ms;
+}
+
+.download-ring[data-state='error'] {
+  border-color: color-mix(in srgb, var(--danger) 45%, var(--line));
+  color: var(--danger);
+}
+
+/* Copy Button -------------------------------------------------------------- */
+.copy-morph {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  color: var(--text-faint);
+  transition: color 180ms ease, background 180ms ease;
+}
+
+.copy-morph:hover {
+  background: color-mix(in srgb, var(--text) 6%, transparent);
+  color: var(--text);
+}
+
+.copy-morph__icons {
+  display: grid;
+}
+
+.copy-morph__icons svg {
+  grid-area: 1 / 1;
+  transition: scale 300ms var(--ui-spring), opacity 180ms ease;
+}
+
+.copy-morph__icons .copy-check {
+  scale: 0.35;
+  opacity: 0;
+  stroke-dasharray: 16;
+  stroke-dashoffset: 16;
+}
+
+.copy-morph[data-copied='true'] {
+  color: var(--success);
+}
+
+.copy-morph[data-copied='true'] .copy-clip {
+  scale: 0.35;
+  opacity: 0;
+}
+
+.copy-morph[data-copied='true'] .copy-check {
+  scale: 1;
+  opacity: 1;
+  stroke-dashoffset: 0;
+  transition: scale 300ms var(--ui-spring), opacity 120ms ease,
+    stroke-dashoffset 260ms var(--ui-ease) 70ms;
+}
+
+/* Hold to Confirm --------------------------------------------------------- */
+.hold-button {
+  --hold-progress: 0;
+  position: relative;
+  display: inline-flex;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 10px;
+  border: 1px solid color-mix(in srgb, var(--danger) 28%, var(--line));
+  border-radius: 999px;
+  background: var(--surface-raised);
+  color: var(--text-faint);
+  font-size: 9px;
+  font-weight: 500;
+  overflow: hidden;
+  user-select: none;
+  touch-action: manipulation;
+  transition: color 180ms ease, border-color 180ms ease, scale 220ms var(--ui-spring);
+}
+
+.hold-button:hover {
+  color: var(--text-soft);
+  border-color: color-mix(in srgb, var(--danger) 45%, var(--line));
+}
+
+.hold-button[data-holding='true'] {
+  color: var(--danger);
+  scale: 0.97;
+}
+
+.hold-button__fill {
+  position: absolute;
+  inset: 0;
+  background: color-mix(in srgb, var(--danger) 13%, transparent);
+  transform: scaleX(var(--hold-progress));
+  transform-origin: left center;
+  pointer-events: none;
+}
+
+.hold-button__label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.hold-button__hint {
+  position: absolute;
+  top: calc(100% + 7px);
+  right: 0;
+  color: var(--danger);
+  font-size: 8px;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 160ms ease;
+}
+
+.hold-button[data-holding='true'] .hold-button__hint {
+  opacity: 1;
+}
+
+/* Shake boundary ----------------------------------------------------------- */
+.shake-boundary {
+  height: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .leaf-tabs__leaf,
+  .ink-switch__fill,
+  .ink-switch__knob,
+  .download-ring,
+  .download-ring__ring .bar,
+  .copy-morph__icons svg,
+  .hold-button {
+    transition-duration: 0.001ms !important;
+  }
+}

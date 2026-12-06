@@ -1,0 +1,466 @@
+{
+  "source": "original-191-v5.mid",
+  "sha256": "3a103f9a48561a0d50f028454e48108267a5ff6740db875c837fc759e69e1fb8",
+  "ppq": 960,
+  "provenance": "original structural fixture based on V3; planned axes not measurements",
+  "limitations": [
+    "constant 4/4 only",
+    "exact-tick coincidence, not groove perception",
+    "key-held intervals, not sounding tails or pedal",
+    "manual roles; unmatched note events excluded from role counts",
+    "no audio, phase or stylistic score"
+  ],
+  "unassigned_notes": 0,
+  "overall": {
+    "note_counts": {
+      "lead": 250,
+      "foundation": 248,
+      "answer": 114,
+      "motion": 175,
+      "sub": 239,
+      "midbass": 144,
+      "disruption": 30,
+      "atmosphere": 26,
+      "kick": 216,
+      "snare": 164,
+      "hat": 576
+    },
+    "distinct_onsets": {
+      "lead": 250,
+      "foundation": 96,
+      "answer": 114,
+      "motion": 175,
+      "sub": 239,
+      "midbass": 144,
+      "disruption": 30,
+      "atmosphere": 26,
+      "kick": 216,
+      "snare": 164,
+      "hat": 576
+    },
+    "lead_keyheld_coverage": 0.4782,
+    "answer_onsets_in_lead_gaps": 1.0,
+    "motion_onset_coincidence_with_lead": 0.0,
+    "kick_onset_coincidence_with_sub": 0.1296,
+    "lead_pitch_range": [
+      65,
+      86
+    ]
+  },
+  "sections": [
+    {
+      "name": "残影",
+      "start_bar": 1,
+      "end_bar": 8,
+      "note_counts": {
+        "lead": 15,
+        "foundation": 24,
+        "answer": 12,
+        "motion": 0,
+        "sub": 8,
+        "midbass": 0,
+        "disruption": 0,
+        "atmosphere": 4,
+        "kick": 9,
+        "snare": 8,
+        "hat": 32
+      },
+      "distinct_onsets": {
+        "lead": 15,
+        "foundation": 8,
+        "answer": 12,
+        "motion": 0,
+        "sub": 8,
+        "midbass": 0,
+        "disruption": 0,
+        "atmosphere": 4,
+        "kick": 9,
+        "snare": 8,
+        "hat": 32
+      },
+      "lead_keyheld_coverage": 0.2773,
+      "answer_onsets_in_lead_gaps": 1.0,
+      "motion_onset_coincidence_with_lead": null,
+      "kick_onset_coincidence_with_sub": 0.5556,
+      "lead_pitch_range": [
+        65,
+        73
+      ],
+      "id": "S1",
+      "target": {
+        "identity": 0.25,
+        "tension": 0.3,
+        "density": 0.2,
+        "roughness": 0.1,
+        "stability": 0.8,
+        "space": 0.8
+      },
+      "events_per_bar": 14.0,
+      "total_events": 112,
+      "exact_kernel_start_bars": [],
+      "scaled_only_kernel_start_bars": [],
+      "note": "targets are authored, counts are symbolic measurements; matches may overlap"
+    },
+    {
+      "name": "辨认",
+      "start_bar": 9,
+      "end_bar": 24,
+      "note_counts": {
+        "lead": 49,
+        "foundation": 44,
+        "answer": 18,
+        "motion": 13,
+        "sub": 28,
+        "midbass": 12,
+        "disruption": 0,
+        "atmosphere": 6,
+        "kick": 29,
+        "snare": 24,
+        "hat": 96
+      },
+      "distinct_onsets": {
+        "lead": 49,
+        "foundation": 16,
+        "answer": 18,
+        "motion": 13,
+        "sub": 28,
+        "midbass": 12,
+        "disruption": 0,
+        "atmosphere": 6,
+        "kick": 29,
+        "snare": 24,
+        "hat": 96
+      },
+      "lead_keyheld_coverage": 0.582,
+      "answer_onsets_in_lead_gaps": 1.0,
+      "motion_onset_coincidence_with_lead": 0.0,
+      "kick_onset_coincidence_with_sub": 0.3103,
+      "lead_pitch_range": [
+        65,
+        84
+      ],
+      "id": "S2",
+      "target": {
+        "identity": 0.9,
+        "tension": 0.45,
+        "density": 0.45,
+        "roughness": 0.15,
+        "stability": 0.85,
+        "space": 0.5
+      },
+      "events_per_bar": 19.938,
+      "total_events": 319,
+      "exact_kernel_start_bars": [
+        9,
+        11,
+        15,
+        19,
+        21
+      ],
+      "scaled_only_kernel_start_bars": [
+        13
+      ],
+      "note": "targets are authored, counts are symbolic measurements; matches may overlap"
+    },
+    {
+      "name": "折裂",
+      "start_bar": 25,
+      "end_bar": 40,
+      "note_counts": {
+        "lead": 42,
+        "foundation": 32,
+        "answer": 21,
+        "motion": 60,
+        "sub": 64,
+        "midbass": 48,
+        "disruption": 18,
+        "atmosphere": 0,
+        "kick": 60,
+        "snare": 44,
+        "hat": 128
+      },
+      "distinct_onsets": {
+        "lead": 42,
+        "foundation": 16,
+        "answer": 21,
+        "motion": 60,
+        "sub": 64,
+        "midbass": 48,
+        "disruption": 18,
+        "atmosphere": 0,
+        "kick": 60,
+        "snare": 44,
+        "hat": 128
+      },
+      "lead_keyheld_coverage": 0.4102,
+      "answer_onsets_in_lead_gaps": 1.0,
+      "motion_onset_coincidence_with_lead": 0.0,
+      "kick_onset_coincidence_with_sub": 0.0,
+      "lead_pitch_range": [
+        65,
+        84
+      ],
+      "id": "S3",
+      "target": {
+        "identity": 0.4,
+        "tension": 0.85,
+        "density": 0.85,
+        "roughness": 0.9,
+        "stability": 0.35,
+        "space": 0.4
+      },
+      "events_per_bar": 32.312,
+      "total_events": 517,
+      "exact_kernel_start_bars": [
+        25,
+        29,
+        31
+      ],
+      "scaled_only_kernel_start_bars": [
+        27
+      ],
+      "note": "targets are authored, counts are symbolic measurements; matches may overlap"
+    },
+    {
+      "name": "失重",
+      "start_bar": 41,
+      "end_bar": 48,
+      "note_counts": {
+        "lead": 6,
+        "foundation": 32,
+        "answer": 12,
+        "motion": 0,
+        "sub": 8,
+        "midbass": 0,
+        "disruption": 0,
+        "atmosphere": 4,
+        "kick": 1,
+        "snare": 0,
+        "hat": 0
+      },
+      "distinct_onsets": {
+        "lead": 6,
+        "foundation": 8,
+        "answer": 12,
+        "motion": 0,
+        "sub": 8,
+        "midbass": 0,
+        "disruption": 0,
+        "atmosphere": 4,
+        "kick": 1,
+        "snare": 0,
+        "hat": 0
+      },
+      "lead_keyheld_coverage": 0.2266,
+      "answer_onsets_in_lead_gaps": 1.0,
+      "motion_onset_coincidence_with_lead": null,
+      "kick_onset_coincidence_with_sub": 1.0,
+      "lead_pitch_range": [
+        65,
+        72
+      ],
+      "id": "S4",
+      "target": {
+        "identity": 0.2,
+        "tension": 0.7,
+        "density": 0.15,
+        "roughness": 0.25,
+        "stability": 0.4,
+        "space": 0.9
+      },
+      "events_per_bar": 7.875,
+      "total_events": 63,
+      "exact_kernel_start_bars": [],
+      "scaled_only_kernel_start_bars": [],
+      "note": "targets are authored, counts are symbolic measurements; matches may overlap"
+    },
+    {
+      "name": "重组",
+      "start_bar": 49,
+      "end_bar": 64,
+      "note_counts": {
+        "lead": 51,
+        "foundation": 36,
+        "answer": 15,
+        "motion": 43,
+        "sub": 52,
+        "midbass": 36,
+        "disruption": 0,
+        "atmosphere": 2,
+        "kick": 44,
+        "snare": 32,
+        "hat": 128
+      },
+      "distinct_onsets": {
+        "lead": 51,
+        "foundation": 16,
+        "answer": 15,
+        "motion": 43,
+        "sub": 52,
+        "midbass": 36,
+        "disruption": 0,
+        "atmosphere": 2,
+        "kick": 44,
+        "snare": 32,
+        "hat": 128
+      },
+      "lead_keyheld_coverage": 0.5781,
+      "answer_onsets_in_lead_gaps": 1.0,
+      "motion_onset_coincidence_with_lead": 0.0,
+      "kick_onset_coincidence_with_sub": 0.0909,
+      "lead_pitch_range": [
+        67,
+        86
+      ],
+      "id": "S5",
+      "target": {
+        "identity": 0.8,
+        "tension": 0.65,
+        "density": 0.65,
+        "roughness": 0.45,
+        "stability": 0.65,
+        "space": 0.6
+      },
+      "events_per_bar": 27.438,
+      "total_events": 439,
+      "exact_kernel_start_bars": [
+        49,
+        51,
+        55,
+        58,
+        61
+      ],
+      "scaled_only_kernel_start_bars": [
+        53,
+        59
+      ],
+      "note": "targets are authored, counts are symbolic measurements; matches may overlap"
+    },
+    {
+      "name": "汇合",
+      "start_bar": 65,
+      "end_bar": 88,
+      "note_counts": {
+        "lead": 76,
+        "foundation": 56,
+        "answer": 27,
+        "motion": 59,
+        "sub": 72,
+        "midbass": 48,
+        "disruption": 12,
+        "atmosphere": 6,
+        "kick": 72,
+        "snare": 56,
+        "hat": 192
+      },
+      "distinct_onsets": {
+        "lead": 76,
+        "foundation": 24,
+        "answer": 27,
+        "motion": 59,
+        "sub": 72,
+        "midbass": 48,
+        "disruption": 12,
+        "atmosphere": 6,
+        "kick": 72,
+        "snare": 56,
+        "hat": 192
+      },
+      "lead_keyheld_coverage": 0.5885,
+      "answer_onsets_in_lead_gaps": 1.0,
+      "motion_onset_coincidence_with_lead": 0.0,
+      "kick_onset_coincidence_with_sub": 0.1111,
+      "lead_pitch_range": [
+        65,
+        84
+      ],
+      "id": "S6",
+      "target": {
+        "identity": 1,
+        "tension": 0.9,
+        "density": 0.85,
+        "roughness": 0.65,
+        "stability": 0.8,
+        "space": 0.65
+      },
+      "events_per_bar": 28.167,
+      "total_events": 676,
+      "exact_kernel_start_bars": [
+        65,
+        67,
+        71,
+        75,
+        77,
+        79,
+        81,
+        83,
+        85
+      ],
+      "scaled_only_kernel_start_bars": [
+        69
+      ],
+      "note": "targets are authored, counts are symbolic measurements; matches may overlap"
+    },
+    {
+      "name": "余像",
+      "start_bar": 89,
+      "end_bar": 96,
+      "note_counts": {
+        "lead": 11,
+        "foundation": 24,
+        "answer": 9,
+        "motion": 0,
+        "sub": 7,
+        "midbass": 0,
+        "disruption": 0,
+        "atmosphere": 4,
+        "kick": 1,
+        "snare": 0,
+        "hat": 0
+      },
+      "distinct_onsets": {
+        "lead": 11,
+        "foundation": 8,
+        "answer": 9,
+        "motion": 0,
+        "sub": 7,
+        "midbass": 0,
+        "disruption": 0,
+        "atmosphere": 4,
+        "kick": 1,
+        "snare": 0,
+        "hat": 0
+      },
+      "lead_keyheld_coverage": 0.3281,
+      "answer_onsets_in_lead_gaps": 1.0,
+      "motion_onset_coincidence_with_lead": null,
+      "kick_onset_coincidence_with_sub": 1.0,
+      "lead_pitch_range": [
+        65,
+        72
+      ],
+      "id": "S7",
+      "target": {
+        "identity": 0.35,
+        "tension": 0.25,
+        "density": 0.1,
+        "roughness": 0.1,
+        "stability": 0.9,
+        "space": 0.9
+      },
+      "events_per_bar": 7.0,
+      "total_events": 56,
+      "exact_kernel_start_bars": [],
+      "scaled_only_kernel_start_bars": [],
+      "note": "targets are authored, counts are symbolic measurements; matches may overlap"
+    }
+  ],
+  "logical_duration_seconds": 120.6282722513089,
+  "checks": {
+    "complete_role_assignment": true,
+    "scene_extent_exact": true,
+    "kernel_returns_after_withdrawal": true,
+    "withdrawal_reduces_density": true,
+    "coda_reduces_density": true
+  }
+}

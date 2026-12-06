@@ -1,0 +1,11 @@
+{
+  "sample_rate": 44100,
+  "frames": 5407905,
+  "duration_seconds": 122.628231292517,
+  "pcm_peak": 5754,
+  "full_scale_samples": 0,
+  "soundfont": "TimGM6mb.sf2",
+  "note": "GM audition proxy, no actual resampling or sidechain, no subjective listening verification",
+  "midi_sha256": "3a103f9a48561a0d50f028454e48108267a5ff6740db875c837fc759e69e1fb8",
+  "mp3_sha256": "be3a9108a4abca9b886642d2503b5f0f3b7626deb8626afd40bc305bc0649e30"
+}

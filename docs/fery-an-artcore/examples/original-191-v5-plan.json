@@ -1,0 +1,1593 @@
+{
+  "provenance": "original structural fixture based on V3; planned axes not measurements",
+  "axis_names": [
+    "identity",
+    "tension",
+    "density",
+    "roughness",
+    "stability",
+    "space"
+  ],
+  "bpm": 191,
+  "meter": [
+    4,
+    4
+  ],
+  "bars": 96,
+  "roles": {
+    "lead": {
+      "track": 1,
+      "channel": 0
+    },
+    "foundation": {
+      "track": 2,
+      "channel": 1
+    },
+    "answer": {
+      "track": 3,
+      "channel": 2
+    },
+    "motion": {
+      "track": 4,
+      "channel": 3
+    },
+    "sub": {
+      "track": 5,
+      "channel": 4
+    },
+    "midbass": {
+      "track": 6,
+      "channel": 5
+    },
+    "disruption": {
+      "track": 7,
+      "channel": 6
+    },
+    "atmosphere": {
+      "track": 8,
+      "channel": 7
+    },
+    "kick": {
+      "track": 9,
+      "channel": 9,
+      "pitches": [
+        36
+      ]
+    },
+    "snare": {
+      "track": 9,
+      "channel": 9,
+      "pitches": [
+        38
+      ]
+    },
+    "hat": {
+      "track": 9,
+      "channel": 9,
+      "pitches": [
+        42
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": "S1",
+      "name": "残影",
+      "start_bar": 1,
+      "end_bar": 8,
+      "target": {
+        "identity": 0.25,
+        "tension": 0.3,
+        "density": 0.2,
+        "roughness": 0.1,
+        "stability": 0.8,
+        "space": 0.8
+      },
+      "intent": "fragment appears before explanation"
+    },
+    {
+      "id": "S2",
+      "name": "辨认",
+      "start_bar": 9,
+      "end_bar": 24,
+      "target": {
+        "identity": 0.9,
+        "tension": 0.45,
+        "density": 0.45,
+        "roughness": 0.15,
+        "stability": 0.85,
+        "space": 0.5
+      },
+      "intent": "complete V3 theme"
+    },
+    {
+      "id": "S3",
+      "name": "折裂",
+      "start_bar": 25,
+      "end_bar": 40,
+      "target": {
+        "identity": 0.4,
+        "tension": 0.85,
+        "density": 0.85,
+        "roughness": 0.9,
+        "stability": 0.35,
+        "space": 0.4
+      },
+      "intent": "shift / fragmentation / drum interruption"
+    },
+    {
+      "id": "S4",
+      "name": "失重",
+      "start_bar": 41,
+      "end_bar": 48,
+      "target": {
+        "identity": 0.2,
+        "tension": 0.7,
+        "density": 0.15,
+        "roughness": 0.25,
+        "stability": 0.4,
+        "space": 0.9
+      },
+      "intent": "quartal suspension and withdrawal"
+    },
+    {
+      "id": "S5",
+      "name": "重组",
+      "start_bar": 49,
+      "end_bar": 64,
+      "target": {
+        "identity": 0.8,
+        "tension": 0.65,
+        "density": 0.65,
+        "roughness": 0.45,
+        "stability": 0.65,
+        "space": 0.6
+      },
+      "intent": "whole cells up 2 semitones"
+    },
+    {
+      "id": "S6",
+      "name": "汇合",
+      "start_bar": 65,
+      "end_bar": 88,
+      "target": {
+        "identity": 1,
+        "tension": 0.9,
+        "density": 0.85,
+        "roughness": 0.65,
+        "stability": 0.8,
+        "space": 0.65
+      },
+      "intent": "return to F center; convergence and release"
+    },
+    {
+      "id": "S7",
+      "name": "余像",
+      "start_bar": 89,
+      "end_bar": 96,
+      "target": {
+        "identity": 0.35,
+        "tension": 0.25,
+        "density": 0.1,
+        "roughness": 0.1,
+        "stability": 0.9,
+        "space": 0.9
+      },
+      "intent": "fragment, cadence, silence"
+    }
+  ],
+  "bar_recipes": [
+    {
+      "bar": 1,
+      "source_bar": 1,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 2,
+      "source_bar": 9,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 3,
+      "source_bar": 1,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 4,
+      "source_bar": 10,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 5,
+      "source_bar": 5,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "stable",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 6,
+      "source_bar": 2,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "stable",
+      "bass_midi": 37,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 7,
+      "source_bar": 11,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "stable",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 8,
+      "source_bar": 4,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "stable",
+      "bass_midi": 46,
+      "voicing_midi": [
+        53,
+        56,
+        61
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 9,
+      "source_bar": 1,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 10,
+      "source_bar": 2,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 37,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 11,
+      "source_bar": 3,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 44,
+      "voicing_midi": [
+        54,
+        59,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 12,
+      "source_bar": 4,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 46,
+      "voicing_midi": [
+        53,
+        56,
+        61
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 13,
+      "source_bar": 5,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 14,
+      "source_bar": 6,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 37,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 15,
+      "source_bar": 7,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 39,
+      "voicing_midi": [
+        55,
+        58,
+        62
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 16,
+      "source_bar": 8,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 36,
+      "voicing_midi": [
+        58,
+        64,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 17,
+      "source_bar": 9,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 18,
+      "source_bar": 10,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 19,
+      "source_bar": 11,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 20,
+      "source_bar": 12,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "withdraw",
+      "bass_midi": 37,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 21,
+      "source_bar": 13,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 46,
+      "voicing_midi": [
+        53,
+        56,
+        61
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 22,
+      "source_bar": 14,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 44,
+      "voicing_midi": [
+        55,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 23,
+      "source_bar": 15,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 36,
+      "voicing_midi": [
+        58,
+        64,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 24,
+      "source_bar": 16,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 25,
+      "source_bar": 1,
+      "transpose": 0,
+      "operation": "shift",
+      "groove": "moving",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 26,
+      "source_bar": 6,
+      "transpose": 0,
+      "operation": "shift",
+      "groove": "moving",
+      "bass_midi": 37,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 27,
+      "source_bar": 5,
+      "transpose": 0,
+      "operation": "shift",
+      "groove": "moving",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 28,
+      "source_bar": 8,
+      "transpose": 0,
+      "operation": "shift",
+      "groove": "moving",
+      "bass_midi": 36,
+      "voicing_midi": [
+        58,
+        64,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 29,
+      "source_bar": 3,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "fracture",
+      "bass_midi": 44,
+      "voicing_midi": [
+        54,
+        59,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 30,
+      "source_bar": 4,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "fracture",
+      "bass_midi": 46,
+      "voicing_midi": [
+        53,
+        56,
+        61
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 31,
+      "source_bar": 7,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "fracture",
+      "bass_midi": 39,
+      "voicing_midi": [
+        55,
+        58,
+        62
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 32,
+      "source_bar": 8,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "fracture",
+      "bass_midi": 36,
+      "voicing_midi": [
+        58,
+        64,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 33,
+      "source_bar": 5,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "fracture",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 34,
+      "source_bar": 5,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "fracture",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 35,
+      "source_bar": 6,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "fracture",
+      "bass_midi": 37,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 36,
+      "source_bar": 8,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "fracture",
+      "bass_midi": 36,
+      "voicing_midi": [
+        58,
+        64,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 37,
+      "source_bar": 13,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "fracture",
+      "bass_midi": 46,
+      "voicing_midi": [
+        53,
+        56,
+        61
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 38,
+      "source_bar": 14,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "fracture",
+      "bass_midi": 44,
+      "voicing_midi": [
+        55,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 39,
+      "source_bar": 15,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "fracture",
+      "bass_midi": 36,
+      "voicing_midi": [
+        58,
+        64,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 40,
+      "source_bar": 16,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "fracture",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 41,
+      "source_bar": 9,
+      "transpose": 0,
+      "operation": "sparse",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        53,
+        58,
+        63,
+        68
+      ],
+      "quartal_override": true
+    },
+    {
+      "bar": 42,
+      "source_bar": 10,
+      "transpose": 0,
+      "operation": "sparse",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        53,
+        58,
+        63,
+        68
+      ],
+      "quartal_override": true
+    },
+    {
+      "bar": 43,
+      "source_bar": 9,
+      "transpose": 0,
+      "operation": "sparse",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        53,
+        58,
+        63,
+        68
+      ],
+      "quartal_override": true
+    },
+    {
+      "bar": 44,
+      "source_bar": 11,
+      "transpose": 0,
+      "operation": "sparse",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        53,
+        58,
+        63,
+        68
+      ],
+      "quartal_override": true
+    },
+    {
+      "bar": 45,
+      "source_bar": 9,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        55,
+        60,
+        65,
+        70
+      ],
+      "quartal_override": true
+    },
+    {
+      "bar": 46,
+      "source_bar": 10,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        55,
+        60,
+        65,
+        70
+      ],
+      "quartal_override": true
+    },
+    {
+      "bar": 47,
+      "source_bar": 11,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        55,
+        60,
+        65,
+        70
+      ],
+      "quartal_override": true
+    },
+    {
+      "bar": 48,
+      "source_bar": 12,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        55,
+        60,
+        65,
+        70
+      ],
+      "quartal_override": true
+    },
+    {
+      "bar": 49,
+      "source_bar": 1,
+      "transpose": 2,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 43,
+      "voicing_midi": [
+        58,
+        62,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 50,
+      "source_bar": 2,
+      "transpose": 2,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 39,
+      "voicing_midi": [
+        58,
+        62,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 51,
+      "source_bar": 3,
+      "transpose": 2,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 46,
+      "voicing_midi": [
+        56,
+        61,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 52,
+      "source_bar": 4,
+      "transpose": 2,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 48,
+      "voicing_midi": [
+        55,
+        58,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 53,
+      "source_bar": 5,
+      "transpose": 2,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 43,
+      "voicing_midi": [
+        58,
+        62,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 54,
+      "source_bar": 6,
+      "transpose": 2,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 39,
+      "voicing_midi": [
+        58,
+        62,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 55,
+      "source_bar": 7,
+      "transpose": 2,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 41,
+      "voicing_midi": [
+        57,
+        60,
+        64
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 56,
+      "source_bar": 8,
+      "transpose": 2,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 38,
+      "voicing_midi": [
+        60,
+        66,
+        69
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 57,
+      "source_bar": 9,
+      "transpose": 2,
+      "operation": "shift",
+      "groove": "moving",
+      "bass_midi": 43,
+      "voicing_midi": [
+        58,
+        62,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 58,
+      "source_bar": 11,
+      "transpose": 2,
+      "operation": "shift",
+      "groove": "moving",
+      "bass_midi": 43,
+      "voicing_midi": [
+        58,
+        62,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 59,
+      "source_bar": 5,
+      "transpose": 2,
+      "operation": "shift",
+      "groove": "moving",
+      "bass_midi": 43,
+      "voicing_midi": [
+        58,
+        62,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 60,
+      "source_bar": 12,
+      "transpose": 2,
+      "operation": "shift",
+      "groove": "moving",
+      "bass_midi": 39,
+      "voicing_midi": [
+        58,
+        62,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 61,
+      "source_bar": 13,
+      "transpose": 2,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 48,
+      "voicing_midi": [
+        55,
+        58,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 62,
+      "source_bar": 14,
+      "transpose": 2,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 46,
+      "voicing_midi": [
+        57,
+        62,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 63,
+      "source_bar": 15,
+      "transpose": 2,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 38,
+      "voicing_midi": [
+        60,
+        66,
+        69
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 64,
+      "source_bar": 16,
+      "transpose": 2,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 43,
+      "voicing_midi": [
+        58,
+        62,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 65,
+      "source_bar": 1,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 66,
+      "source_bar": 2,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 37,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 67,
+      "source_bar": 3,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 44,
+      "voicing_midi": [
+        54,
+        59,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 68,
+      "source_bar": 4,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "moving",
+      "bass_midi": 46,
+      "voicing_midi": [
+        53,
+        56,
+        61
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 69,
+      "source_bar": 5,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "fracture",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 70,
+      "source_bar": 6,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "fracture",
+      "bass_midi": 37,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 71,
+      "source_bar": 7,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "fracture",
+      "bass_midi": 39,
+      "voicing_midi": [
+        55,
+        58,
+        62
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 72,
+      "source_bar": 8,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "fracture",
+      "bass_midi": 36,
+      "voicing_midi": [
+        58,
+        64,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 73,
+      "source_bar": 9,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 74,
+      "source_bar": 10,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 75,
+      "source_bar": 11,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 76,
+      "source_bar": 12,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 37,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 77,
+      "source_bar": 1,
+      "transpose": 0,
+      "operation": "shift",
+      "groove": "moving",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 78,
+      "source_bar": 6,
+      "transpose": 0,
+      "operation": "shift",
+      "groove": "moving",
+      "bass_midi": 37,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 79,
+      "source_bar": 7,
+      "transpose": 0,
+      "operation": "shift",
+      "groove": "moving",
+      "bass_midi": 39,
+      "voicing_midi": [
+        55,
+        58,
+        62
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 80,
+      "source_bar": 8,
+      "transpose": 0,
+      "operation": "shift",
+      "groove": "moving",
+      "bass_midi": 36,
+      "voicing_midi": [
+        58,
+        64,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 81,
+      "source_bar": 13,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "fracture",
+      "bass_midi": 46,
+      "voicing_midi": [
+        53,
+        56,
+        61
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 82,
+      "source_bar": 14,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "fracture",
+      "bass_midi": 44,
+      "voicing_midi": [
+        55,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 83,
+      "source_bar": 7,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "fracture",
+      "bass_midi": 39,
+      "voicing_midi": [
+        55,
+        58,
+        62
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 84,
+      "source_bar": 8,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "fracture",
+      "bass_midi": 36,
+      "voicing_midi": [
+        58,
+        64,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 85,
+      "source_bar": 13,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 46,
+      "voicing_midi": [
+        53,
+        56,
+        61
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 86,
+      "source_bar": 14,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 44,
+      "voicing_midi": [
+        55,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 87,
+      "source_bar": 15,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 36,
+      "voicing_midi": [
+        58,
+        64,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 88,
+      "source_bar": 16,
+      "transpose": 0,
+      "operation": "full",
+      "groove": "stable",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 89,
+      "source_bar": 1,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 90,
+      "source_bar": 9,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 91,
+      "source_bar": 10,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 92,
+      "source_bar": 11,
+      "transpose": 0,
+      "operation": "fragment",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 93,
+      "source_bar": 9,
+      "transpose": 0,
+      "operation": "sparse",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 94,
+      "source_bar": 10,
+      "transpose": 0,
+      "operation": "sparse",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        63
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 95,
+      "source_bar": 15,
+      "transpose": 0,
+      "operation": "sparse",
+      "groove": "withdraw",
+      "bass_midi": 36,
+      "voicing_midi": [
+        58,
+        64,
+        67
+      ],
+      "quartal_override": false
+    },
+    {
+      "bar": 96,
+      "source_bar": 16,
+      "transpose": 0,
+      "operation": "new cadence",
+      "groove": "withdraw",
+      "bass_midi": 41,
+      "voicing_midi": [
+        56,
+        60,
+        65
+      ],
+      "quartal_override": false
+    }
+  ],
+  "premise": "一段记忆被反复折射，失去完整性后以改变的上下文重获身份。",
+  "contradiction": "主题身份 vs 节奏及和声环境的破裂",
+  "irreversible_change": "完整主题被切断，在低音踏板与四度和声中失去原先的和声语境",
+  "final_state": "F中心恢复，但只留下片段和单音终止",
+  "alternatives": [
+    {
+      "type": "linear-with-return",
+      "chosen": true,
+      "reason": "明确展示动机从完整到破碎再回归的可验证变化"
+    },
+    {
+      "type": "cyclic-open",
+      "chosen": false,
+      "reason": "开放循环可保留悬念，但不适合本轮验证明确的终止与密度回落"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "S1",
+      "to": "S2",
+      "invariant": "原始音程核",
+      "change": "片段扩为完整四音主题",
+      "cue": "bar 9 完整动机"
+    },
+    {
+      "from": "S2",
+      "to": "S3",
+      "invariant": "音程与和声细胞",
+      "change": "起音错位与打击增加",
+      "cue": "bar 25 延后四分之一拍"
+    },
+    {
+      "from": "S3",
+      "to": "S4",
+      "invariant": "F中心与钢琴音源",
+      "change": "打击/运动层抽离，四度和声",
+      "cue": "bar 41 F踏板与四度堆叠"
+    },
+    {
+      "from": "S4",
+      "to": "S5",
+      "invariant": "原始音程指纹",
+      "change": "恢复主题并整体上移全音",
+      "cue": "bar 49 G区域的移调主题"
+    },
+    {
+      "from": "S5",
+      "to": "S6",
+      "invariant": "核心音程与相对节奏",
+      "change": "回到F区域并恢复运动",
+      "cue": "bar 65 F区域主题"
+    },
+    {
+      "from": "S6",
+      "to": "S7",
+      "invariant": "F中心与主题片段",
+      "change": "减法编曲",
+      "cue": "bar 89 主题片段，bar 96 F终止"
+    }
+  ]
+}

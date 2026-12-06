@@ -1,0 +1,94 @@
+# ---------------------------------------------------------------------------
+# Build outputs
+# ---------------------------------------------------------------------------
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+*.obj
+*.o
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.exe
+*.dll
+
+# ---------------------------------------------------------------------------
+# Local tooling state (not part of the project)
+# ---------------------------------------------------------------------------
+/release-backup/
+/.release-backup/
+/.dsh/
+/.trae-html-share-packages/
+/.screenshots/
+/.pnpm-store/
+/.npm/
+/.cargo/
+*.log
+
+# ---------------------------------------------------------------------------
+# Generated artifacts from rendering and analysis
+# Committed evidence lives in docs/images, tests/golden and the per-project
+# analysis summaries; raw renders, IR dumps and intermediate audio are
+# reproducible with `mplc`.
+# ---------------------------------------------------------------------------
+*.wav
+*.mp3
+*.flac
+*.aiff
+*.asd
+*.mplproj
+*.music.ir
+*.temporal.ir
+*.production.ir
+*.trace.json
+__pycache__/
+*.pyc
+
+# Golden artifacts and benchmark references are fixtures: keep them.
+!tests/golden/**
+!bench/reference/**
+
+# ---------------------------------------------------------------------------
+# Local test / repair artifacts
+# ---------------------------------------------------------------------------
+.mpl-repair-*.mpl
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------------
+# Web toolchain
+# ---------------------------------------------------------------------------
+/web/node_modules/
+/web/dist/
+/web/dist-tauri/
+/web/.runtime/
+/web/.runtime-ui-*.html
+/web/.webview2/
+/web/coverage/
+/web/test-results/
+/web/playwright-report/
+/web/*.tsbuildinfo
+/web/vite.config.js
+/web/vite.config.d.ts
+/web/*.log
+
+# ---------------------------------------------------------------------------
+# Tauri build outputs and generated resources
+# ---------------------------------------------------------------------------
+/web/src-tauri/target/
+/web/src-tauri/gen/
+/web/src-tauri/resources/
+/web/src-tauri/icons/android/
+/web/src-tauri/icons/ios/
+
+# ---------------------------------------------------------------------------
+# Screenshot / visual test artifacts
+# Official docs images live in docs/images and stay tracked.
+# ---------------------------------------------------------------------------
+/web/*.png
+/web/inspector-*.png
+/web/studio-*.png
+/web/tauri-*.png

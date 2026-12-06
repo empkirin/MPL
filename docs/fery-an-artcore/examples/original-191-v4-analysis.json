@@ -1,0 +1,212 @@
+{
+  "source": "original-191-v4.mid",
+  "sha256": "9d6dd9e4aeed9bd6f7ce05247b55bd5ca530e22a1ebe52298e6b71bf98b7eb0c",
+  "ppq": 960,
+  "provenance": "original arrangement of V3 fixture, not reference corpus",
+  "limitations": [
+    "constant 4/4 only",
+    "exact-tick coincidence, not groove perception",
+    "key-held intervals, not sounding tails or pedal",
+    "manual roles; unmatched note events excluded from role counts",
+    "no audio, phase or stylistic score"
+  ],
+  "unassigned_notes": 0,
+  "overall": {
+    "note_counts": {
+      "lead": 49,
+      "foundation": 40,
+      "answer": 17,
+      "motion": 32,
+      "sub": 37,
+      "midbass": 21,
+      "disruption": 6,
+      "atmosphere": 6,
+      "kick": 28,
+      "snare": 14,
+      "hat": 56
+    },
+    "distinct_onsets": {
+      "lead": 49,
+      "foundation": 16,
+      "answer": 17,
+      "motion": 32,
+      "sub": 37,
+      "midbass": 21,
+      "disruption": 6,
+      "atmosphere": 6,
+      "kick": 28,
+      "snare": 14,
+      "hat": 56
+    },
+    "lead_keyheld_coverage": 0.582,
+    "answer_onsets_in_lead_gaps": 1.0,
+    "motion_onset_coincidence_with_lead": 0.0,
+    "kick_onset_coincidence_with_sub": 0.1429,
+    "lead_pitch_range": [
+      65,
+      84
+    ]
+  },
+  "sections": [
+    {
+      "name": "A / identity",
+      "start_bar": 1,
+      "end_bar": 4,
+      "note_counts": {
+        "lead": 14,
+        "foundation": 12,
+        "answer": 4,
+        "motion": 0,
+        "sub": 4,
+        "midbass": 0,
+        "disruption": 0,
+        "atmosphere": 2,
+        "kick": 2,
+        "snare": 0,
+        "hat": 0
+      },
+      "distinct_onsets": {
+        "lead": 14,
+        "foundation": 4,
+        "answer": 4,
+        "motion": 0,
+        "sub": 4,
+        "midbass": 0,
+        "disruption": 0,
+        "atmosphere": 2,
+        "kick": 2,
+        "snare": 0,
+        "hat": 0
+      },
+      "lead_keyheld_coverage": 0.6406,
+      "answer_onsets_in_lead_gaps": 1.0,
+      "motion_onset_coincidence_with_lead": null,
+      "kick_onset_coincidence_with_sub": 1.0,
+      "lead_pitch_range": [
+        65,
+        75
+      ]
+    },
+    {
+      "name": "A-prime / motion",
+      "start_bar": 5,
+      "end_bar": 8,
+      "note_counts": {
+        "lead": 14,
+        "foundation": 8,
+        "answer": 0,
+        "motion": 20,
+        "sub": 16,
+        "midbass": 12,
+        "disruption": 3,
+        "atmosphere": 0,
+        "kick": 12,
+        "snare": 8,
+        "hat": 32
+      },
+      "distinct_onsets": {
+        "lead": 14,
+        "foundation": 4,
+        "answer": 0,
+        "motion": 20,
+        "sub": 16,
+        "midbass": 12,
+        "disruption": 3,
+        "atmosphere": 0,
+        "kick": 12,
+        "snare": 8,
+        "hat": 32
+      },
+      "lead_keyheld_coverage": 0.5,
+      "answer_onsets_in_lead_gaps": null,
+      "motion_onset_coincidence_with_lead": 0.0,
+      "kick_onset_coincidence_with_sub": 0.0,
+      "lead_pitch_range": [
+        65,
+        79
+      ]
+    },
+    {
+      "name": "B / withdrawal",
+      "start_bar": 9,
+      "end_bar": 12,
+      "note_counts": {
+        "lead": 10,
+        "foundation": 12,
+        "answer": 10,
+        "motion": 0,
+        "sub": 4,
+        "midbass": 0,
+        "disruption": 0,
+        "atmosphere": 2,
+        "kick": 1,
+        "snare": 0,
+        "hat": 0
+      },
+      "distinct_onsets": {
+        "lead": 10,
+        "foundation": 4,
+        "answer": 10,
+        "motion": 0,
+        "sub": 4,
+        "midbass": 0,
+        "disruption": 0,
+        "atmosphere": 2,
+        "kick": 1,
+        "snare": 0,
+        "hat": 0
+      },
+      "lead_keyheld_coverage": 0.5312,
+      "answer_onsets_in_lead_gaps": 1.0,
+      "motion_onset_coincidence_with_lead": null,
+      "kick_onset_coincidence_with_sub": 1.0,
+      "lead_pitch_range": [
+        65,
+        73
+      ]
+    },
+    {
+      "name": "A-double-prime / convergence",
+      "start_bar": 13,
+      "end_bar": 16,
+      "note_counts": {
+        "lead": 11,
+        "foundation": 8,
+        "answer": 3,
+        "motion": 12,
+        "sub": 13,
+        "midbass": 9,
+        "disruption": 3,
+        "atmosphere": 2,
+        "kick": 13,
+        "snare": 6,
+        "hat": 24
+      },
+      "distinct_onsets": {
+        "lead": 11,
+        "foundation": 4,
+        "answer": 3,
+        "motion": 12,
+        "sub": 13,
+        "midbass": 9,
+        "disruption": 3,
+        "atmosphere": 2,
+        "kick": 13,
+        "snare": 6,
+        "hat": 24
+      },
+      "lead_keyheld_coverage": 0.6562,
+      "answer_onsets_in_lead_gaps": 1.0,
+      "motion_onset_coincidence_with_lead": 0.0,
+      "kick_onset_coincidence_with_sub": 0.0769,
+      "lead_pitch_range": [
+        72,
+        84
+      ]
+    }
+  ],
+  "checks": {
+    "v3_lead_events_unchanged": true,
+    "role_coverage_complete": true
+  }
+}

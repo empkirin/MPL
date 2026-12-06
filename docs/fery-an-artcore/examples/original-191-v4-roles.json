@@ -1,0 +1,80 @@
+{
+  "provenance": "original arrangement of V3 fixture, not reference corpus",
+  "roles": {
+    "lead": {
+      "track": 1,
+      "channel": 0
+    },
+    "foundation": {
+      "track": 2,
+      "channel": 1
+    },
+    "answer": {
+      "track": 3,
+      "channel": 2
+    },
+    "motion": {
+      "track": 4,
+      "channel": 3
+    },
+    "sub": {
+      "track": 5,
+      "channel": 4
+    },
+    "midbass": {
+      "track": 6,
+      "channel": 5
+    },
+    "disruption": {
+      "track": 7,
+      "channel": 6
+    },
+    "atmosphere": {
+      "track": 8,
+      "channel": 7
+    },
+    "kick": {
+      "track": 9,
+      "channel": 9,
+      "pitches": [
+        36
+      ]
+    },
+    "snare": {
+      "track": 9,
+      "channel": 9,
+      "pitches": [
+        38
+      ]
+    },
+    "hat": {
+      "track": 9,
+      "channel": 9,
+      "pitches": [
+        42
+      ]
+    }
+  },
+  "sections": [
+    {
+      "name": "A / identity",
+      "start_bar": 1,
+      "end_bar": 4
+    },
+    {
+      "name": "A-prime / motion",
+      "start_bar": 5,
+      "end_bar": 8
+    },
+    {
+      "name": "B / withdrawal",
+      "start_bar": 9,
+      "end_bar": 12
+    },
+    {
+      "name": "A-double-prime / convergence",
+      "start_bar": 13,
+      "end_bar": 16
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+test_example (test_analyze_midi.Tests.test_example) ... ok
+test_fraction_and_drum (test_analyze_midi.Tests.test_fraction_and_drum) ... ok
+test_unmatched (test_analyze_midi.Tests.test_unmatched) ... ok
+test_contour_not_exact (test_melodic_grammar.GrammarTests.test_contour_not_exact) ... ok
+test_drum_rejected (test_melodic_grammar.GrammarTests.test_drum_rejected) ... ok
+test_fixture (test_melodic_grammar.GrammarTests.test_fixture) ... ok
+test_no_cross_phrase (test_melodic_grammar.GrammarTests.test_no_cross_phrase) ... ok
+test_nonoverlap (test_melodic_grammar.GrammarTests.test_nonoverlap) ... ok
+test_polyphony_rejected (test_melodic_grammar.GrammarTests.test_polyphony_rejected) ... ok
+test_scaled (test_melodic_grammar.GrammarTests.test_scaled) ... ok
+test_transposition (test_melodic_grammar.GrammarTests.test_transposition) ... ok
+test_carry_in (test_texture_analysis.TextureTests.test_carry_in) ... ok
+test_fixture (test_texture_analysis.TextureTests.test_fixture) ... ok
+test_gap_onset_boundary (test_texture_analysis.TextureTests.test_gap_onset_boundary) ... ok
+test_lead_preserved (test_texture_analysis.TextureTests.test_lead_preserved) ... ok
+test_no_events_undefined (test_texture_analysis.TextureTests.test_no_events_undefined) ... ok
+test_overlap_role_rejected (test_texture_analysis.TextureTests.test_overlap_role_rejected) ... ok
+test_poly_lead_rejected (test_texture_analysis.TextureTests.test_poly_lead_rejected) ... ok
+test_sections_coverage (test_texture_analysis.TextureTests.test_sections_coverage) ... ok
+test_union (test_texture_analysis.TextureTests.test_union) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.027s
+
+OK

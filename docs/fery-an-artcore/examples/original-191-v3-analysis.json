@@ -1,0 +1,517 @@
+{
+  "source": "original-191-v3.mid",
+  "sha256": "85b07fd855a6e886b27b0c8d86f838db28f29c0a483eeb33e9436427541437c5",
+  "track": 1,
+  "channel": 0,
+  "time_unit": "quarter note",
+  "gap_threshold": "1",
+  "phrase_method": "key-held rest >= threshold; heuristic, not annotated musical phrases",
+  "warnings": [],
+  "note_count": 49,
+  "pitch_range": [
+    65,
+    84
+  ],
+  "within_phrase_interval_histogram": {
+    "7": 6,
+    "-2": 15,
+    "1": 4,
+    "4": 3,
+    "-1": 2,
+    "3": 2,
+    "-3": 1
+  },
+  "within_phrase_step_ratio": 0.6363636363636364,
+  "phrases": [
+    {
+      "start": "1/2",
+      "end": "3",
+      "note_count": 4,
+      "peak_starts": [
+        "1"
+      ],
+      "range_semitones": 7
+    },
+    {
+      "start": "4",
+      "end": "15/2",
+      "note_count": 3,
+      "peak_starts": [
+        "6"
+      ],
+      "range_semitones": 5
+    },
+    {
+      "start": "17/2",
+      "end": "11",
+      "note_count": 4,
+      "peak_starts": [
+        "9"
+      ],
+      "range_semitones": 7
+    },
+    {
+      "start": "12",
+      "end": "15",
+      "note_count": 3,
+      "peak_starts": [
+        "12"
+      ],
+      "range_semitones": 3
+    },
+    {
+      "start": "33/2",
+      "end": "71/4",
+      "note_count": 4,
+      "peak_starts": [
+        "67/4"
+      ],
+      "range_semitones": 7
+    },
+    {
+      "start": "20",
+      "end": "23",
+      "note_count": 4,
+      "peak_starts": [
+        "22"
+      ],
+      "range_semitones": 10
+    },
+    {
+      "start": "49/2",
+      "end": "27",
+      "note_count": 4,
+      "peak_starts": [
+        "25"
+      ],
+      "range_semitones": 7
+    },
+    {
+      "start": "28",
+      "end": "30",
+      "note_count": 2,
+      "peak_starts": [
+        "57/2"
+      ],
+      "range_semitones": 1
+    },
+    {
+      "start": "32",
+      "end": "34",
+      "note_count": 1,
+      "peak_starts": [
+        "32"
+      ],
+      "range_semitones": 0
+    },
+    {
+      "start": "37",
+      "end": "77/2",
+      "note_count": 2,
+      "peak_starts": [
+        "37"
+      ],
+      "range_semitones": 3
+    },
+    {
+      "start": "81/2",
+      "end": "43",
+      "note_count": 4,
+      "peak_starts": [
+        "41"
+      ],
+      "range_semitones": 7
+    },
+    {
+      "start": "44",
+      "end": "47",
+      "note_count": 3,
+      "peak_starts": [
+        "46"
+      ],
+      "range_semitones": 1
+    },
+    {
+      "start": "48",
+      "end": "51",
+      "note_count": 4,
+      "peak_starts": [
+        "97/2"
+      ],
+      "range_semitones": 7
+    },
+    {
+      "start": "52",
+      "end": "55",
+      "note_count": 3,
+      "peak_starts": [
+        "52"
+      ],
+      "range_semitones": 4
+    },
+    {
+      "start": "56",
+      "end": "59",
+      "note_count": 3,
+      "peak_starts": [
+        "57"
+      ],
+      "range_semitones": 5
+    },
+    {
+      "start": "60",
+      "end": "62",
+      "note_count": 1,
+      "peak_starts": [
+        "60"
+      ],
+      "range_semitones": 0
+    }
+  ],
+  "motif_candidates": {
+    "3_joint": [
+      {
+        "fingerprint": [
+          [
+            -2,
+            -2
+          ],
+          [
+            "1/4",
+            "3/4"
+          ]
+        ],
+        "raw_count": 5,
+        "nonoverlap_count": 5,
+        "starts_quarters": [
+          "1",
+          "9",
+          "25",
+          "41",
+          "97/2"
+        ]
+      },
+      {
+        "fingerprint": [
+          [
+            7,
+            -2
+          ],
+          [
+            "1/2",
+            "1/4"
+          ]
+        ],
+        "raw_count": 5,
+        "nonoverlap_count": 5,
+        "starts_quarters": [
+          "1/2",
+          "17/2",
+          "49/2",
+          "81/2",
+          "48"
+        ]
+      }
+    ],
+    "3_scaled": [
+      {
+        "fingerprint": [
+          [
+            -2,
+            -2
+          ],
+          [
+            "1",
+            "3"
+          ]
+        ],
+        "raw_count": 6,
+        "nonoverlap_count": 6,
+        "starts_quarters": [
+          "1",
+          "9",
+          "67/4",
+          "25",
+          "41",
+          "97/2"
+        ]
+      },
+      {
+        "fingerprint": [
+          [
+            7,
+            -2
+          ],
+          [
+            "1",
+            "1/2"
+          ]
+        ],
+        "raw_count": 6,
+        "nonoverlap_count": 6,
+        "starts_quarters": [
+          "1/2",
+          "17/2",
+          "33/2",
+          "49/2",
+          "81/2",
+          "48"
+        ]
+      }
+    ],
+    "3_pitch": [
+      {
+        "fingerprint": [
+          -2,
+          -2
+        ],
+        "raw_count": 7,
+        "nonoverlap_count": 7,
+        "starts_quarters": [
+          "1",
+          "9",
+          "67/4",
+          "25",
+          "41",
+          "97/2",
+          "52"
+        ]
+      },
+      {
+        "fingerprint": [
+          7,
+          -2
+        ],
+        "raw_count": 6,
+        "nonoverlap_count": 6,
+        "starts_quarters": [
+          "1/2",
+          "17/2",
+          "33/2",
+          "49/2",
+          "81/2",
+          "48"
+        ]
+      }
+    ],
+    "3_rhythm": [
+      {
+        "fingerprint": [
+          "1/2",
+          "1/4"
+        ],
+        "raw_count": 5,
+        "nonoverlap_count": 5,
+        "starts_quarters": [
+          "1/2",
+          "17/2",
+          "49/2",
+          "81/2",
+          "48"
+        ]
+      },
+      {
+        "fingerprint": [
+          "1/4",
+          "3/4"
+        ],
+        "raw_count": 5,
+        "nonoverlap_count": 5,
+        "starts_quarters": [
+          "1",
+          "9",
+          "25",
+          "41",
+          "97/2"
+        ]
+      },
+      {
+        "fingerprint": [
+          "3/2",
+          "1/2"
+        ],
+        "raw_count": 2,
+        "nonoverlap_count": 2,
+        "starts_quarters": [
+          "12",
+          "52"
+        ]
+      }
+    ],
+    "3_contour": [
+      {
+        "fingerprint": [
+          -1,
+          -1
+        ],
+        "raw_count": 8,
+        "nonoverlap_count": 8,
+        "starts_quarters": [
+          "1",
+          "9",
+          "12",
+          "67/4",
+          "25",
+          "41",
+          "97/2",
+          "52"
+        ]
+      },
+      {
+        "fingerprint": [
+          1,
+          -1
+        ],
+        "raw_count": 7,
+        "nonoverlap_count": 7,
+        "starts_quarters": [
+          "1/2",
+          "17/2",
+          "33/2",
+          "49/2",
+          "81/2",
+          "44",
+          "48"
+        ]
+      },
+      {
+        "fingerprint": [
+          1,
+          1
+        ],
+        "raw_count": 4,
+        "nonoverlap_count": 3,
+        "starts_quarters": [
+          "4",
+          "20",
+          "56"
+        ]
+      }
+    ],
+    "4_joint": [
+      {
+        "fingerprint": [
+          [
+            7,
+            -2,
+            -2
+          ],
+          [
+            "1/2",
+            "1/4",
+            "3/4"
+          ]
+        ],
+        "raw_count": 5,
+        "nonoverlap_count": 5,
+        "starts_quarters": [
+          "1/2",
+          "17/2",
+          "49/2",
+          "81/2",
+          "48"
+        ]
+      }
+    ],
+    "4_scaled": [
+      {
+        "fingerprint": [
+          [
+            7,
+            -2,
+            -2
+          ],
+          [
+            "1",
+            "1/2",
+            "3/2"
+          ]
+        ],
+        "raw_count": 6,
+        "nonoverlap_count": 6,
+        "starts_quarters": [
+          "1/2",
+          "17/2",
+          "33/2",
+          "49/2",
+          "81/2",
+          "48"
+        ]
+      }
+    ],
+    "4_pitch": [
+      {
+        "fingerprint": [
+          7,
+          -2,
+          -2
+        ],
+        "raw_count": 6,
+        "nonoverlap_count": 6,
+        "starts_quarters": [
+          "1/2",
+          "17/2",
+          "33/2",
+          "49/2",
+          "81/2",
+          "48"
+        ]
+      }
+    ],
+    "4_rhythm": [
+      {
+        "fingerprint": [
+          "1/2",
+          "1/4",
+          "3/4"
+        ],
+        "raw_count": 5,
+        "nonoverlap_count": 5,
+        "starts_quarters": [
+          "1/2",
+          "17/2",
+          "49/2",
+          "81/2",
+          "48"
+        ]
+      }
+    ],
+    "4_contour": [
+      {
+        "fingerprint": [
+          1,
+          -1,
+          -1
+        ],
+        "raw_count": 6,
+        "nonoverlap_count": 6,
+        "starts_quarters": [
+          "1/2",
+          "17/2",
+          "33/2",
+          "49/2",
+          "81/2",
+          "48"
+        ]
+      }
+    ],
+    "5_joint": [],
+    "5_scaled": [],
+    "5_pitch": [],
+    "5_rhythm": [],
+    "5_contour": []
+  },
+  "limitations": [
+    "No automatic melody extraction, harmony roles, expressive accent or style attribution.",
+    "Fingerprints use onset intervals, not note lengths; repeated patterns are candidates, not semantic motifs.",
+    "No windows cross heuristic phrase boundaries; contour and rhythm matches can be coincidental."
+  ],
+  "declared_transform_checks": {
+    "bar3_transposition": true,
+    "bar5_diminution": true,
+    "bar7_transposition": true,
+    "bar11_reprise": true,
+    "bar13_reanchoring": true
+  },
+  "provenance": "original synthetic fixture; not reference artist data"
+}

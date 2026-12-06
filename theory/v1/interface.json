@@ -1,0 +1,191 @@
+{
+  "format": "mpl.theory-engineering-interface",
+  "version": 1,
+  "theoryVersion": "UTPMP draft (external)",
+  "note": "This interface records claims; it does not assert that all UTPMP draft propositions are proven.",
+  "claims": [
+    {
+      "theoryClaimId": "UTPMP-METER-ANCHOR",
+      "theoryVersion": "draft",
+      "implementationRef": "core:MeterMap.resolveDuration",
+      "assumedSemantics": "positive bars are anchored to bar boundaries; negative bars are linear displacements",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_meter.cpp", "docs/meter-map-spec.md"],
+      "knownCounterexamples": [],
+      "limitations": "does not cover mid-bar meter changes"
+    },
+    {
+      "theoryClaimId": "UTPMP-RHYTHM-PERIOD",
+      "theoryVersion": "draft",
+      "implementationRef": "core:rhythm.commonPeriod",
+      "assumedSemantics": "exact rational LCM of event periods",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_rhythm.cpp"],
+      "knownCounterexamples": [],
+      "limitations": "bounded event/period limits"
+    },
+    {
+      "theoryClaimId": "UTPMP-VOICE-LEADING-COST",
+      "theoryVersion": "draft",
+      "implementationRef": "core:voiceLead",
+      "assumedSemantics": "minimum total semitone movement under hard constraints; bounded search",
+      "conformanceStatus": "implementation-approximation",
+      "verificationEvidence": ["tests/test_harmony.cpp:VoiceLeadSeparatesProvisionalCandidateFromCompletedOptimum", "tests/test_functions.cpp:VoiceLeadBudgetStatesReachMplPrograms", "docs/voice-relations-spec.md"],
+      "knownCounterexamples": ["budget exhaustion is not a proof of unsatisfiability"],
+      "limitations": "searchComplete distinguishes exhaustive vs budget-limited. MPL source accepts 1..20000 visited nodes and treats invalid input as a diagnostic. Provisional candidates have no global optimality certificate."
+    },
+    {
+      "theoryClaimId": "UTPMP-HARMONY-OVERLAP",
+      "theoryVersion": "draft",
+      "implementationRef": "core:harmony.eventAt",
+      "assumedSemantics": "right-continuous; greatest start; later declaration wins ties",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_harmony.cpp"],
+      "knownCounterexamples": [],
+      "limitations": "no functional-harmony inference"
+    },
+    {
+      "theoryClaimId": "UTPMP-FRAGMENT-ALGEBRA",
+      "theoryVersion": "UTPMP full research manuscript, section 2",
+      "implementationRef": "src/music/Transforms.cpp",
+      "assumedSemantics": "On logical extent and the multiset of note values, sequence is associative with a zero-span empty identity, and parallel is associative and commutative.",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_core.cpp:FragmentAlgebraHoldsOnBoundedSymbolicProjection"],
+      "knownCounterexamples": [],
+      "limitations": "Bounded case enumeration. Ignores origin and playback order. Assumes representable rational arithmetic and offsets supported by Fragment."
+    },
+    {
+      "theoryClaimId": "UTPMP-EDIT-RESPONSE",
+      "theoryVersion": "UTPMP full research manuscript, section 6",
+      "implementationRef": "MPL frontend and ProductionIR",
+      "assumedSemantics": "Equal logical spans and symbolic notes can have different responses to editing a shared versus an independent definition.",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_delta.cpp:SharedThemeAndExpandedEventsHaveDifferentEditResponses"],
+      "knownCounterexamples": ["Equal initial symbolic outputs compile to D4/D4 and D4/C4 respectively after the same source-definition edit."],
+      "limitations": "Constructive counterexample for one edit interface and one projection. Makes no claim about model success or perception."
+    },
+    {
+      "theoryClaimId": "UTPMP-FRAME-PROJECTION",
+      "theoryVersion": "MPL-programmable-music-production, section 4",
+      "implementationRef": "src/analysis/SemanticDelta.cpp; src/lab/Task.cpp",
+      "assumedSemantics": "A frame conclusion is conditional on the coverage of the semantic delta projection.",
+      "conformanceStatus": "implementation-approximation",
+      "verificationEvidence": ["tests/test_delta.cpp", "tests/test_lab.cpp", "docs/frame-contract-spec.md"],
+      "knownCounterexamples": ["Before the mix projection expansion, a send gain change alone was invisible to production.mix.", "Before binding coverage, switching between declared curves could leave both the symbolic notes and curve definitions unchanged, hiding a performance or automation edit. A wildcard also hid a misspelled fixed object or property."],
+      "limitations": "Covers declared mix fields and compares automation curve references by compiled ID. Does not establish waveform or perceptual equivalence."
+    },
+    {
+      "theoryClaimId": "UTPMP-MIDI-TICK-FIDELITY",
+      "theoryVersion": "UTPMP full research manuscript, section 14",
+      "implementationRef": "src/backend/MidiBackend.cpp",
+      "assumedSemantics": "A reduced whole-note coordinate n/d is exact iff d divides four times PPQ. Inexact symbolic note boundaries are rounded and reported at export.",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_backend.cpp:MidiPpqExactnessUsesReducedQuarterNoteDenominators", "tests/test_backend.cpp:MidiTickRoundingPreservesPrecisionAtHalfTicksAndInt64Limits", "tests/test_backend.cpp:MidiExportReportsSymbolicNoteQuantizationAndPreservesPositiveLength"],
+      "knownCounterexamples": ["Before exact rounding, a rational position just below half a tick rounded up via floating point. A sub-tick note was silently lengthened to one tick."],
+      "limitations": "Applies to symbolic note boundaries before timing and gate expression. Does not choose PPQ automatically, establish physical playback equivalence, or remove MIDI file limits."
+    },
+    {
+      "theoryClaimId": "UTPMP-TYPED-GUARDS",
+      "theoryVersion": "UTPMP full research manuscript, sections 2 and 8",
+      "implementationRef": "src/frontend/Lowering.cpp",
+      "assumedSemantics": "Boolean guards evaluate only reachable operands after both operands are type checked. Int order is exact and Pitch comparison observes sounding MIDI pitch.",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_functions.cpp:LogicalGuardsOnlyEvaluateTheSelectedOperand", "tests/test_functions.cpp:ComparisonPreservesExactIntegerAndSoundingPitchOrder", "tests/test_functions.cpp:MixedNumericComparisonPreservesIntegerOrderAtDoubleBoundaries"],
+      "knownCounterexamples": ["Eager evaluation raised a list bounds error on a skipped operand. Double conversion conflated adjacent Int values at 2^53, and Pitch comparisons read a default numeric value."],
+      "limitations": "Mixed comparisons use the represented double, so precision already lost before comparison cannot be recovered. Pitch comparison does not equate spelling-sensitive transformations."
+    },
+    {
+      "theoryClaimId": "UTPMP-BOUNDED-INTEGER-EVALUATION",
+      "theoryVersion": "UTPMP full research manuscript, sections 2 and 8",
+      "implementationRef": "src/frontend/Lowering.cpp; src/frontend/Lexer.cpp",
+      "assumedSemantics": "Int arithmetic preserves representable signed 64-bit results. Evaluated division by zero and out-of-range integer results produce diagnostics.",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_functions.cpp:ArithmeticDiagnosesRuntimeZeroDivisors", "tests/test_functions.cpp:IntegerArithmeticPreservesBoundariesAndDiagnosesOverflow", "tests/test_functions.cpp:OutOfRangeNumericLiteralIsALexicalDiagnostic"],
+      "knownCounterexamples": ["Before the fix, an evaluated zero divisor could silently produce zero and an oversized literal could escape as a host exception."],
+      "limitations": "Applies to Int operators and range endpoints. Number retains double-precision arithmetic."
+    },
+    {
+      "theoryClaimId": "UTPMP-EXPRESSION-GROUPING",
+      "theoryVersion": "UTPMP full research manuscript, sections 8 and 11",
+      "implementationRef": "src/frontend/Parser.cpp",
+      "assumedSemantics": "Parentheses form an expression group. For an unchanged evaluation tree, grouping preserves the observed musical value while retaining the source span.",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_functions.cpp:GroupedExpressionsOverridePrecedenceAndPreserveMusicalValues"],
+      "knownCounterexamples": [],
+      "limitations": "Conformance evidence covers finite source examples with short-circuit guards and byte equality of MIDI output. Deliberate precedence changes can change the result."
+    },
+    {
+      "theoryClaimId": "UTPMP-BOUNDED-COLLECTION-COMPOSITION",
+      "theoryVersion": "UTPMP full research manuscript, sections 2 and 9",
+      "implementationRef": "src/frontend/Sema.cpp; src/frontend/Lowering.cpp",
+      "assumedSemantics": "Typed list concatenation preserves order and multiplicity. Empty values are identities and parentheses around concatenation preserve the result within the bounded domain.",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_collections.cpp:CollectionCompositionPreservesOrderMultiplicityAndInputs", "tests/test_collections.cpp:CollectionConcatLawsHoldUnderMusicalObservation", "tests/test_collections.cpp:CollectionCompositionChecksTypesAndCapacity"],
+      "knownCounterexamples": [],
+      "limitations": "Matching list element types and results of at most 1024 elements. Musical identity and associativity are checked on a finite MIDI observation. The builtins do not implement higher-order iteration."
+    },
+    {
+      "theoryClaimId": "UTPMP-BOUNDED-PREDICATE-COMPOSITION",
+      "theoryVersion": "UTPMP full research manuscript, sections 2 and 9",
+      "implementationRef": "src/frontend/Parser.cpp; src/frontend/Sema.cpp; src/frontend/Lowering.cpp",
+      "assumedSemantics": "A filtered comprehension preserves order and multiplicity and evaluates the body only for accepted elements. Successive pure filters and a short-circuit conjunction yield the same results when both executions succeed.",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_collections.cpp:FilteredComprehensionPreservesOrderDuplicatesAndMusicalOutput", "tests/test_collections.cpp:FilteredComprehensionSkipsBodyButChecksItsType", "tests/test_modules.cpp:ModuleRewritesFilteredComprehensionPredicateInLoopScope"],
+      "knownCounterexamples": [],
+      "limitations": "Fusing filters can change iteration cost and evaluation order across elements. Evidence compares successful executions on a finite musical case."
+    },
+    {
+      "theoryClaimId": "UTPMP-BOUNDED-LEFT-FOLD",
+      "theoryVersion": "UTPMP full research manuscript, sections 2 and 9",
+      "implementationRef": "src/frontend/Sema.cpp; src/frontend/Lowering.cpp",
+      "assumedSemantics": "A bounded left fold returns the seed for empty input and splits over concatenation when both executions succeed in the same context.",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_collections.cpp:FoldReconstructsPitchSequenceAndKeepsEmptyIdentity", "tests/test_collections.cpp:FoldRejectsInvalidStepsAndHonorsIterationBudget", "tests/test_modules.cpp:ModuleFoldResolvesItsPrivateStep"],
+      "knownCounterexamples": [],
+      "limitations": "Named nonrecursive callbacks only. Equivalence concerns returned values and the tested MIDI observation, subject to collection, iteration and function budgets."
+    },
+    {
+      "theoryClaimId": "UTPMP-BOUNDED-PREFIX-SCAN",
+      "theoryVersion": "UTPMP full research manuscript, sections 2 and 9",
+      "implementationRef": "src/frontend/Sema.cpp; src/frontend/Lowering.cpp",
+      "assumedSemantics": "Scan includes the initial value. Its element at index i has the value of a left fold over the first i inputs when both evaluations succeed.",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_collections.cpp:ScanMatchesEveryPrefixFoldAndReconstructsMelody", "tests/test_collections.cpp:ScanEnforcesOutputCapacityAndAccumulatorType"],
+      "knownCounterexamples": [],
+      "limitations": "Finite observation in a shared context. Named callbacks, non-list accumulators and the 1024-element output cap apply. The equivalence does not assert equal resource costs."
+    },
+    {
+      "theoryClaimId": "UTPMP-CONTEXT-ADEQUACY",
+      "theoryVersion": "candidate",
+      "implementationRef": "knowledge:AdaptiveContext",
+      "assumedSemantics": "adaptive context is a cost optimization, not a proof of model success",
+      "conformanceStatus": "unverified",
+      "verificationEvidence": ["context-accessibility-001 (offline only)"],
+      "knownCounterexamples": [],
+      "limitations": "requires real-model comparison; not claimed"
+    },
+    {
+      "theoryClaimId": "UTPMP-MIX-AUTOMATION-TIME",
+      "theoryVersion": "UTPMP full research manuscript, section 14",
+      "implementationRef": "src/audio/ReferenceAudioBackend.cpp",
+      "assumedSemantics": "The offline reference renderer evaluates musical automation at the musical coordinate of each sample frame, independently of processing block segmentation.",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": ["tests/test_signal.cpp:StepAutomationUsesExactFrameAcrossBlockSizes", "tests/test_signal.cpp:ProcessorAutomationIsBlockSizeStable"],
+      "knownCounterexamples": ["Interpolating between block endpoints made a step audible before its musical boundary."],
+      "limitations": "Verified on two offline render fixtures. Processor smoothing remains part of DSP behavior. Performance and third-party backends require independent measurements."
+    },
+    {
+      "theoryClaimId": "UTPMP-MIX-LATENCY-COMPENSATION",
+      "theoryVersion": "UTPMP full research manuscript, section 14",
+      "implementationRef": "src/audio/AudioExecution.cpp; src/audio/ReferenceAudioBackend.cpp",
+      "assumedSemantics": "Acyclic signal graph inputs at each destination share a content frame after compensating fixed processing latencies. The final render trims the accumulated output latency.",
+      "conformanceStatus": "conforms-by-design",
+      "verificationEvidence": [
+        "tests/test_analysis.cpp:ParallelLimiterPathsAlignAtTheMasterMixer",
+        "tests/test_analysis.cpp:SidechainKeyAlignsWithDelayedCompressorInput"
+      ],
+      "knownCounterexamples": ["Prior renders cropped by the longest branch while leaving the shorter branches uncorrected."],
+      "limitations": "Reference offline backend, fixed reported processor delays and current signal topology. Intentional effect delays keep their effect timing."
+    }
+  ]
+}

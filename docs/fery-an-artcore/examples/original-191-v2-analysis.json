@@ -1,0 +1,131 @@
+{
+  "source": "original-191-v2.mid",
+  "sha256": "a36f3ce638b8afeca8918d5a8aebaee558aa0f0dccae2a6515864308e0816d1d",
+  "ppq": 960,
+  "time_unit": "quarter note",
+  "tempo_events": [
+    {
+      "beat": "0",
+      "us_per_quarter": 314136
+    }
+  ],
+  "meter_events": [
+    {
+      "beat": "0",
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "issues": [],
+  "groups": [
+    {
+      "track": 1,
+      "channel": 0,
+      "drum": false,
+      "note_count": 36,
+      "monophonic_key_held": true,
+      "span_quarters": "32",
+      "onsets_per_quarter_of_span": 1.125,
+      "onset_fraction_of_quarter": {
+        "0": 24,
+        "3/4": 7,
+        "1/2": 5
+      },
+      "duration_histogram": {
+        "3/4": 9,
+        "1/4": 7,
+        "3/2": 5,
+        "1/2": 9,
+        "1": 5,
+        "2": 1
+      },
+      "pitch_range": [
+        72,
+        85
+      ],
+      "interval_histogram_semitones": {
+        "7": 3,
+        "1": 4,
+        "-3": 6,
+        "2": 2,
+        "-2": 5,
+        "-5": 4,
+        "-4": 1,
+        "4": 4,
+        "3": 1,
+        "6": 1,
+        "-1": 1,
+        "-6": 1,
+        "5": 2
+      },
+      "interval_count": 35,
+      "step_ratio_1_or_2_semitones": 0.34285714285714286,
+      "repeated_three_note_fingerprints": [
+        {
+          "intervals": [
+            7,
+            1
+          ],
+          "ioi_quarters": [
+            "3/4",
+            "1/4"
+          ],
+          "count": 3
+        }
+      ],
+      "repeated_four_note_fingerprints": []
+    },
+    {
+      "track": 2,
+      "channel": 1,
+      "drum": false,
+      "note_count": 24,
+      "monophonic_key_held": false,
+      "span_quarters": "32",
+      "onsets_per_quarter_of_span": 0.75,
+      "onset_fraction_of_quarter": {
+        "0": 24
+      },
+      "duration_histogram": {
+        "4": 24
+      },
+      "pitch_range": [
+        56,
+        67
+      ],
+      "melody_metrics": "not computed: drum or overlapping/polyphonic notes"
+    },
+    {
+      "track": 3,
+      "channel": 2,
+      "drum": false,
+      "note_count": 8,
+      "monophonic_key_held": true,
+      "span_quarters": "32",
+      "onsets_per_quarter_of_span": 0.25,
+      "onset_fraction_of_quarter": {
+        "0": 8
+      },
+      "duration_histogram": {
+        "4": 8
+      },
+      "pitch_range": [
+        36,
+        46
+      ],
+      "interval_histogram_semitones": {
+        "-4": 1,
+        "9": 1,
+        "-10": 1,
+        "5": 1,
+        "0": 1,
+        "-1": 1,
+        "1": 1
+      },
+      "interval_count": 7,
+      "step_ratio_1_or_2_semitones": 0.2857142857142857,
+      "repeated_three_note_fingerprints": [],
+      "repeated_four_note_fingerprints": []
+    }
+  ]
+}
