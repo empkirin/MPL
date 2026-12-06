@@ -1,5 +1,9 @@
-# Normalize text files to LF in the repository.
-* text=auto
+# Normalize text files to LF in the repository *and* in the working tree/archive,
+# so checkouts are byte-identical across machines and archive output is
+# reproducible. Without the explicit eol=lf, `git archive` on Windows can rewrite
+# text files to CRLF, which changes recorded source offsets and breaks the golden
+# artifacts.
+* text=auto eol=lf
 
 # Golden test artifacts are compared byte-for-byte by the test suite. They must not
 # be line-ending converted on checkout or on `git archive`: a CRLF rewrite makes the
