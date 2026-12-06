@@ -4,8 +4,11 @@ lift the intro, add the bridge inversion/retrograde, retune the master.
 Kept in the project so the final render is reproducible from the early file.
 """
 import io
+import pathlib
 
-P = r"F:\MPL\projects\lumenfall\lumenfall.mpl"
+ROOT = pathlib.Path(__file__).resolve().parent
+
+P = str(ROOT / "lumenfall.mpl")
 s = io.open(P, encoding="utf-8").read()
 
 def rep(old, new):

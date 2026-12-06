@@ -1,7 +1,10 @@
 import json
 from fractions import Fraction as F
+import pathlib
 
-d = json.load(open(r"F:\MPL\projects\lumenfall\build\lumenfall.production.ir"))
+ROOT = pathlib.Path(__file__).resolve().parent
+
+d = json.load(open(str(ROOT / "build" / "lumenfall.production.ir")))
 
 NAT = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 

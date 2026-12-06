@@ -2,12 +2,14 @@
 
 Usage: python finalize.py <src.wav> <dst.wav> <seconds> [fadeSeconds]
 """
+import pathlib
 import sys
 import wave
 
 import numpy as np
 
-sys.path.insert(0, r"F:\MPL\projects\lumenfall")
+ROOT = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
 from analyze import read_wav  # noqa: E402
 
 src, dst = sys.argv[1], sys.argv[2]

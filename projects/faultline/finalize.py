@@ -1,10 +1,12 @@
 """Trim the render tail and write a 16-bit delivery WAV."""
+import pathlib
 import sys
 import wave
 
 import numpy as np
 
-sys.path.insert(0, r"F:\MPL\projects\faultline")
+ROOT = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
 from analyze import read_wav  # noqa: E402
 
 src = sys.argv[1]

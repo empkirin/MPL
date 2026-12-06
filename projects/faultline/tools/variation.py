@@ -1,6 +1,9 @@
 import io, sys
+import pathlib
 
-path = r"F:\MPL\projects\faultline\faultline.mpl"
+ROOT = pathlib.Path(__file__).resolve().parent
+
+path = str(ROOT / "faultline.mpl")
 src = io.open(path, encoding="utf-8").read()
 
 themeA2 = '''let ThemeA2 = notes span 2 bars {

@@ -1,6 +1,9 @@
 import json
+import pathlib
 
-d = json.load(open(r"F:\MPL\projects\lumenfall\build\analysis\analysis.json"))
+ROOT = pathlib.Path(__file__).resolve().parent
+
+d = json.load(open(str(ROOT / "build" / "analysis" / "analysis.json")))
 print("integrated", d["integratedLufs"], "tp", d["truePeakDbtp"],
       "peak", d["samplePeakDbfs"], "crest", d["crestDb"], "rms", d["rmsDbfs"])
 for s in d["sections"]:

@@ -1,6 +1,9 @@
 import io, re, sys
+import pathlib
 
-path = r"F:\MPL\projects\faultline\faultline.mpl"
+ROOT = pathlib.Path(__file__).resolve().parent
+
+path = str(ROOT / "faultline.mpl")
 src = io.open(path, encoding="utf-8").read()
 
 repl = [

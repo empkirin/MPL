@@ -5,8 +5,11 @@ into the bridge), extends every break clip, and shifts all later automation by
 +7 whole notes (the Break goes from 14 to 21 whole notes).
 """
 import io
+import pathlib
 
-P = r"F:\MPL\projects\lumenfall\lumenfall.mpl"
+ROOT = pathlib.Path(__file__).resolve().parent
+
+P = str(ROOT / "lumenfall.mpl")
 s = io.open(P, encoding="utf-8").read()
 
 def rep(old, new):

@@ -1,4 +1,4 @@
-﻿"""Draw an annotated spectrogram card for Vesperline."""
+"""Draw an annotated spectrogram card for Vesperline."""
 import math
 import os
 import sys

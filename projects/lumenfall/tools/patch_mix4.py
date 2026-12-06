@@ -1,7 +1,10 @@
 """Fourth pass: pull the cluster rolls back so the Build sits under the drop."""
 import io
+import pathlib
 
-P = r"F:\MPL\projects\lumenfall\lumenfall.mpl"
+ROOT = pathlib.Path(__file__).resolve().parent
+
+P = str(ROOT / "lumenfall.mpl")
 s = io.open(P, encoding="utf-8").read()
 
 def rep(old, new):
