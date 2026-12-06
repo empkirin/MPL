@@ -1,7 +1,7 @@
 {
   "format": "mpl.ast",
   "version": 1,
-  "file": "F:/MPL/examples\\core.mpl",
+  "file": "examples/core.mpl",
   "span": {
     "line": 3,
     "column": 1,

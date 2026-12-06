@@ -29,6 +29,44 @@ std::filesystem::path examplePath(const std::string& name) {
     return std::filesystem::path(MPL_EXAMPLES_DIR) / name;
 }
 
+/// Replace machine-specific absolute paths in a golden payload with the
+/// repo-relative path that produced them, so the golden file does not depend on
+/// where the repository is checked out. Paths are embedded through the JSON
+/// writer, which escapes backslashes, so the escaped and forward-slash forms are
+/// both replaced.
+std::string portableGolden(const std::string& payload,
+                           const std::filesystem::path& absolute,
+                           const std::string& relative) {
+    std::string normalized = relative;
+    for (char& character : normalized) {
+        if (character == '\\') {
+            character = '/';
+        }
+    }
+    const std::string native = absolute.string();
+    std::string forward = native;
+    for (char& character : forward) {
+        if (character == '\\') {
+            character = '/';
+        }
+    }
+    std::string escaped = native;
+    std::string::size_type position = 0;
+    while ((position = escaped.find('\\', position)) != std::string::npos) {
+        escaped.replace(position, 1, "\\\\");
+        position += 2;
+    }
+    std::string result = payload;
+    for (const std::string& candidate : {escaped, native, forward}) {
+        position = 0;
+        while ((position = result.find(candidate, position)) != std::string::npos) {
+            result.replace(position, candidate.size(), normalized);
+            position += normalized.size();
+        }
+    }
+    return result;
+}
+
 FrontendResult compileExample(const std::string& name) {
     const std::filesystem::path path = examplePath(name);
     return compileSource(readText(path), path.string());
@@ -232,7 +270,8 @@ MPL_TEST(CoreAstGolden) {
     Parser parser(lexer.lex(), diagnostics);
     const Module module = parser.parse();
     MPL_CHECK_EQ(diagnostics.toHuman(), std::string());
-    checkGolden(astToJson(module), "core.ast.json");
+    checkGolden(portableGolden(astToJson(module), path, "examples/core.mpl"),
+                "core.ast.json");
 }
 
 MPL_TEST(NameResolutionDiagnostics) {
