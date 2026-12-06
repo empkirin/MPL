@@ -1,2 +1,23 @@
-# Auto detect text files and perform LF normalization
+# Normalize text files to LF in the repository.
 * text=auto
+
+# Golden test artifacts are compared byte-for-byte by the test suite. They must not
+# be line-ending converted on checkout or on `git archive`: a CRLF rewrite makes the
+# golden tests fail on a fresh clone. Keep them verbatim.
+tests/golden/** -text
+
+# Binary asset types (defensive; also keeps diffs sane).
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.icns binary
+*.pdf binary
+*.docx binary
+*.wav binary
+*.mp3 binary
+*.zip binary
+*.exe binary
+*.dll binary
+*.lib binary
+*.pdb binary
