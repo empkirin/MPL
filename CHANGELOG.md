@@ -19,6 +19,12 @@ See [`include/mpl/Version.hpp`](include/mpl/Version.hpp) for the authoritative v
   16, with regression test
   `FunctionDeepCallChainReportsLimitWithoutStackOverflow` covering 20/64/256-level
   chains. See `docs/technical-debt.md` TD-54.
+- **Reproducible builds from a fresh checkout.** A clean `git archive` export failed
+  7 golden tests that pass in the original working tree, for three separate reasons,
+  all now fixed: `tests/golden/**` was line-ending converted to CRLF (now `-text`);
+  text files were not pinned to LF, which shifted recorded source offsets (now
+  `* text=auto eol=lf`); and `core.ast.json` embedded the machine-specific absolute
+  example path (now normalised to `examples/core.mpl`).
 - Fixed-latency path alignment is documented consistently: `docs/audio-execution-spec.md`
   no longer claims PDC is unimplemented while §6.1 describes it as implemented.
 - `mplc` no longer hard-codes its version string in four places; it reports
@@ -31,6 +37,7 @@ See [`include/mpl/Version.hpp`](include/mpl/Version.hpp) for the authoritative v
   policies.
 - Rendered audio and build artifacts are no longer tracked; they are reproducible with
   `mplc` (see `.gitignore`).
+- Added a documentation index (`docs/README.md`) and this changelog.
 
 ## [0.5.0-beta] — 2026-12-06
 
@@ -81,6 +88,8 @@ First public release. Compiler `0.5.0-beta`, language `0.4.0`, stdlib `0.4.0`.
 See [`docs/reports/public-release-regression.md`](docs/reports/public-release-regression.md)
 for the measured state of this release: **399/399** tests (Debug and Release),
 **370/370** core-only, CTest 2/2, MRP-001 at 144 objects / 247 notes / 921,818 frames.
+Those numbers were reproduced from a clean `git archive` export of the release commit,
+not only in the development working tree.
 
 [Unreleased]: https://github.com/lcr-yeyan/MPL/compare/v0.5.0-beta...HEAD
 [0.5.0-beta]: https://github.com/lcr-yeyan/MPL/releases/tag/v0.5.0-beta

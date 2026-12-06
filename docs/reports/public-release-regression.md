@@ -103,3 +103,27 @@ build-core-only\Release\mpl_tests.exe
 build\Release\mplc.exe build examples\math-rock.mpl -o out\mrp-001
 build\Release\mplc.exe analyze out\mrp-001\math-rock.wav --json
 ```
+
+## 8. 从提交导出后重建的验证（portability）
+
+发布前的验证不只在本机工作树内进行。把 `HEAD` 用 `git archive` 导出到一个全新目录、
+从零配置并构建后，首次得到 **392/399**，暴露出三个只在"陌生检出目录"下才出现的缺陷：
+
+| # | 现象 | 根因 | 修复 |
+| --- | --- | --- | --- |
+| 1 | 7 个 golden 测试失败（`ReferenceExampleGoldenArtifacts`、`CoreDemoGolden*`、`TemporalDemoGoldenArtifacts`、`AudioExampleRendersAndGoldenStats`、`ProductionDemoRendersGoldenStats`、`CoreAstGolden`） | `.gitattributes` 只有 `* text=auto`，`git archive`/检出在 Windows 上把 `tests/golden/**` 改写成 CRLF；测试按字节比较 | `tests/golden/** -text` 保持逐字节不变 |
+| 2 | `CoreAstGolden` 仍失败，AST 中 `offset`/`length` 整体偏移 | 文本仍可能被转成 CRLF，源码偏移随之改变 | `.gitattributes` 改为 `* text=auto eol=lf`，索引、工作树与 archive 一律 LF |
+| 3 | `CoreAstGolden` 仍失败，`file` 字段为检出目录的绝对路径 | golden 里嵌入了 `MPL_EXAMPLES_DIR` 的绝对路径 | 测试在比较前把绝对路径归一化为 `examples/core.mpl`（同时匹配 JSON 转义与正斜杠形式），重新生成 golden |
+
+修复后，同一导出目录从零配置、构建、测试全部通过：
+
+```text
+exported files: 1046
+399/399 tests passed
+100% tests passed, 0 tests failed out of 2      (CTest)
+MRP-001: 144 objects / 4 tracks / 14 clips / 247 notes / 921,818 frames
+         -3.64 dBFS / -3.26 dBTP / -15.69 LUFS
+```
+
+这条路径现在是发布前的标准检查：`git archive HEAD` → 新目录 → configure → build →
+test。它保证"在本机能过"与"在别人的机器上能过"是同一件事。
