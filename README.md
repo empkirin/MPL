@@ -201,6 +201,7 @@ lcp/                    frozen experiment contexts
 projects/               full-length works written in MPL
 web/                    MPL Studio (React + CodeMirror 6 + Tauri 2)
 player/                 standalone browser player for rendered pieces
+lcp/                    frozen Language Context Packages for model experiments
 tools/                  CLI entry points and analysis scripts
 ```
 
