@@ -22,7 +22,7 @@
 /.dsh/
 /.trae-html-share-packages/
 /.screenshots/
-/.pnpm-store/
+**/.pnpm-store/
 /.npm/
 /.cargo/
 *.log
