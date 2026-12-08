@@ -1,6 +1,6 @@
 # Documentation licence
 
-Copyright (C) 2026 lcr-yeyan and the MPL contributors.
+Copyright (C) 2026 empkirin and the MPL contributors.
 
 Except where otherwise noted, the **documentation and scholarly material** in this
 repository is licensed under the **Creative Commons Attribution 4.0 International
@@ -27,9 +27,9 @@ Human-readable summary: <https://creativecommons.org/licenses/by/4.0/>
 
 Suggested attribution:
 
-> lcr-yeyan and the MPL contributors, *MPL — Music Production Language* and
+> empkirin and the MPL contributors, *MPL — Music Production Language* and
 > *Unified Theory of Programmable Music Production*, 2026,
-> <https://github.com/lcr-yeyan/MPL>, CC BY 4.0.
+> <https://github.com/empkirin/MPL>, CC BY 4.0.
 
 ## What is *not* covered
 

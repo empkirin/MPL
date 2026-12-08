@@ -94,15 +94,19 @@ B3  +1 → C#4   （B 是升高的四级，保留升高）
 F4  -2 → Db4
 ```
 
-### harmonize(fragment, degreeOffsets, velocity=80) → Fragment
+### harmonize(fragment, degreeOffsets) → Fragment
 
 上下文：`key`。
 
 - 对每个输入音，按 `degreeOffsets` 生成若干音级偏移的和弦音，偏移 0 不合法。
-- 生成音与原音同起点、同时值，力度由参数决定（默认 80）。
+- 生成音与原音同起点、同时值，力度固定为 80。
 - 原音 origin 不变；生成音 origin = harmonize 节点 id。
-- 至少一个偏移，力度必须在 1..127。
+- 至少一个偏移。
 - 不检查和声功能、不避免声部交叉、不做声部进行优化。
+
+`velocity` 第三个参数只出现在早期草案中，语言 0.4.0 与当前编译器**不接受**它；
+调用 `harmonize(f, offsets, velocity)` 会得到 `type-arity`。需要控制生成音力度时，
+在生成后对 Fragment 做后续处理，或改用 `parallel`/`note` 显式构造。
 
 示例（F minor，`{2,4}`）：
 

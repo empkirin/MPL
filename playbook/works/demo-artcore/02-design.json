@@ -1,0 +1,97 @@
+{
+  "format": "mpl.creative-design",
+  "version": 1,
+  "title": "Demo: Chrysalis",
+  "timing": {
+    "tempoBpm": 150,
+    "meter": "4/4",
+    "key": "F# minor",
+    "bars": 16,
+    "targetSeconds": 25.6
+  },
+  "form": [
+    {
+      "name": "Intro",
+      "bars": 2,
+      "energy": 1,
+      "job": "state the motif head and the room; no drums",
+      "focus": "piano fragment",
+      "texture": ["piano", "pad"]
+    },
+    {
+      "name": "A",
+      "bars": 6,
+      "energy": 3,
+      "job": "state the motif, answer it, cadence on the dominant; half-time groove",
+      "focus": "piano motif",
+      "texture": ["piano", "pad", "bass", "kick", "snare", "hat"]
+    },
+    {
+      "name": "B",
+      "bars": 6,
+      "energy": 5,
+      "job": "lift the motif into the high register, add cello counter and full drums",
+      "focus": "piano lead + cello",
+      "texture": ["piano", "pad", "cello", "bass", "drums", "impact"]
+    },
+    {
+      "name": "Outro",
+      "bars": 2,
+      "energy": 2,
+      "job": "recall the head and resolve to F#; thin out",
+      "focus": "piano",
+      "texture": ["piano", "pad", "bass"]
+    }
+  ],
+  "motif": {
+    "name": "M",
+    "bars": 2,
+    "identity": "3+3+2 eighth feel; F#-A leap, semitone G# neighbour, then a descent C#-B-A-F#",
+    "transformations": [
+      {
+        "operation": "transpose",
+        "detail": "+5 st into Dmaj9 for the B-section lift; rhythm and contour preserved"
+      },
+      {
+        "operation": "reverse",
+        "detail": "retrograde for the A-section answer; pitch set preserved"
+      },
+      {
+        "operation": "transpose",
+        "detail": "+7 st into E6 for the highest register; the dominant cadence follows"
+      }
+    ]
+  },
+  "harmony": {
+    "plan": ["F#m9", "Dmaj9", "Bm9", "C#7b9", "E6"],
+    "rhythm": "2 bars per chord in A and B; one-bar Bm9/C#7b9 cadence",
+    "notes": "F#m9 opens and closes; Dmaj9 is the lift colour; C#7b9 is the dominant."
+  },
+  "instrumentation": [
+    {"role": "lead", "asset": "ConcertPiano", "register": "F#4-E6"},
+    {"role": "pad", "asset": "StringPadSlow", "register": "F#3-F#5"},
+    {"role": "counter", "asset": "Cello", "register": "F#2-C4"},
+    {"role": "bass", "asset": "VitalRift", "register": "F#1-F#2"},
+    {"role": "kick", "asset": "KickBody", "register": "low"},
+    {"role": "snare", "asset": "SnareDesign", "register": "mid"},
+    {"role": "hat", "asset": "HatDesign", "register": "high"},
+    {"role": "impact", "asset": "ImpactHit", "register": "full"}
+  ],
+  "production": {
+    "targetLufs": -14,
+    "truePeakDbtp": -1,
+    "space": "one hall send for piano/pad/cello; dry drums",
+    "dynamicBrief": "intro sparse, A half-time, B full, outro thin"
+  },
+  "constraints": [
+    "the lead stays between F#4 and E6",
+    "the opening motif head returns in the outro",
+    "no chord lasts four bars except the tonic frames",
+    "the final WAV is -14 LUFS +/- 0.5 and at most -1 dBTP"
+  ],
+  "nonGoals": [
+    "not a full 3-minute production",
+    "no vocal and no sampled reference material"
+  ]
+}
+

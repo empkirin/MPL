@@ -10,8 +10,26 @@ See [`include/mpl/Version.hpp`](include/mpl/Version.hpp) for the authoritative v
 
 ## [Unreleased]
 
+### Added
+
+- **Creation playbook.** A model-agnostic method for composing, arranging and producing
+  music in MPL: repository-level agent contract (`AGENTS.md`), staged workflow with
+  gates, current language card, verified idioms, composition/arrangement/production/
+  critique skills, genre profile, templates, a symbolic score report
+  (`playbook/tools/mpl_report.py`), a long-line melody report
+  (`playbook/tools/melody_report.py`), a frame checker
+  (`playbook/tools/frame_check.py`), a playbook self-check, three verified examples
+  and a worked 16-bar demo. Long-form pieces additionally require a 64+ bar
+  monophonic lead sheet (stage 3b) before harmony or arrangement. The audit and evidence are in
+  `docs/reports/playbook-audit.md`. The playbook is optional for language work and
+  required for music-creation tasks; it does not change `mpl_core`.
+
 ### Fixed
 
+- **`harmonize` documented with a third argument the compiler does not accept.**
+  `docs/operator-spec.md` listed `harmonize(fragment, degreeOffsets, velocity=80)`;
+  language 0.4.0 and the compiler take two arguments and generate velocity 80. The
+  spec now matches the compiler and states the `type-arity` failure explicitly.
 - **Compile-time stack overflow on deep call chains.** Lowering evaluates calls
   recursively, so the call-depth budget is also a stack bound. At 32 levels, a
   40-deep non-recursive call chain overflowed the 1 MiB debug stack before the
@@ -97,5 +115,5 @@ for the measured state of this release: **399/399** tests (Debug and Release),
 Those numbers were reproduced from a clean `git archive` export of the release commit,
 not only in the development working tree.
 
-[Unreleased]: https://github.com/lcr-yeyan/MPL/compare/v0.5.0-beta...HEAD
-[0.5.0-beta]: https://github.com/lcr-yeyan/MPL/releases/tag/v0.5.0-beta
+[Unreleased]: https://github.com/empkirin/MPL/compare/v0.5.0-beta...HEAD
+[0.5.0-beta]: https://github.com/empkirin/MPL/releases/tag/v0.5.0-beta

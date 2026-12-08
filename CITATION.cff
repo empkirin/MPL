@@ -9,13 +9,13 @@ abstract: >-
   accompanying Unified Theory of Programmable Music Production (UTPMP) formalises
   the representation and verification model that MPL is used to test.
 authors:
-  - alias: "lcr-yeyan"
+  - alias: "empkirin"
     name-particle: ""
 version: "0.5.0-beta"
 date-released: "2026-12-06"
 license: GPL-3.0-or-later
-repository-code: "https://github.com/lcr-yeyan/MPL"
-url: "https://github.com/lcr-yeyan/MPL"
+repository-code: "https://github.com/empkirin/MPL"
+url: "https://github.com/empkirin/MPL"
 keywords:
   - music programming language
   - domain-specific language
@@ -28,11 +28,11 @@ preferred-citation:
   type: manuscript
   title: "Unified Theory of Programmable Music Production"
   authors:
-    - alias: "lcr-yeyan"
+    - alias: "empkirin"
   year: 2026
   status: "preprint"
   license: CC-BY-4.0
-  url: "https://github.com/lcr-yeyan/MPL/blob/main/docs/papers/UTPMP-technical-report.docx"
+  url: "https://github.com/empkirin/MPL/blob/main/docs/papers/UTPMP-technical-report.docx"
   notes: >-
     Technical report / preprint, not peer reviewed. Formal framework covering musical
     algebra, structure identity, time evolution, relations and constraint solving,
@@ -47,4 +47,4 @@ references:
     title: "MPL Studio"
     version: "0.1.0"
     license: GPL-3.0-or-later
-    url: "https://github.com/lcr-yeyan/MPL/tree/main/web"
+    url: "https://github.com/empkirin/MPL/tree/main/web"

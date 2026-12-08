@@ -1,0 +1,81 @@
+{
+  "format": "mpl.creative-design",
+  "version": 1,
+  "title": "Pupa Rework",
+  "timing": {
+    "tempoBpm": 202,
+    "meter": "4/4",
+    "key": "G# minor",
+    "bars": 176,
+    "targetSeconds": 209.1
+  },
+  "form": [
+    {"name": "Intro", "bars": 8, "energy": 1, "job": "establish the piano arpeggio and two motif fragments", "focus": "piano arpeggio", "texture": ["piano arp", "piano lead", "strings"]},
+    {"name": "A1", "bars": 16, "energy": 3, "job": "state the motif and its answer over half-time drums", "focus": "piano lead", "texture": ["piano lead", "piano arp", "piano chord", "bass", "drums"]},
+    {"name": "A2", "bars": 16, "energy": 4, "job": "develop the motif, add the counterline and full drums", "focus": "piano lead + counter", "texture": ["piano lead", "piano arp", "piano chord", "piano low", "bass", "drums"]},
+    {"name": "B1", "bars": 16, "energy": 3, "job": "F minor episode; piano solo colour and a half-time pulse", "focus": "piano lead", "texture": ["piano lead", "piano arp", "piano chord", "strings", "bass"]},
+    {"name": "Break1", "bars": 8, "energy": 1, "job": "piano alone; augment the F-minor motif and remove the drums", "focus": "piano", "texture": ["piano lead", "piano chord"]},
+    {"name": "Build1", "bars": 8, "energy": 4, "job": "16th arpeggios, snare roll and dominant pressure back to G# minor", "focus": "arp + drums", "texture": ["piano arp", "piano lead", "bass", "drums"]},
+    {"name": "Drop1", "bars": 32, "energy": 5, "job": "motif in octaves over full band; four 8-bar phrases", "focus": "piano lead", "texture": ["piano lead", "piano arp", "piano chord", "piano low", "strings", "bass", "drums"]},
+    {"name": "Break2", "bars": 8, "energy": 2, "job": "C# minor piano break; no drums, wide register", "focus": "piano", "texture": ["piano lead", "piano chord", "strings"]},
+    {"name": "Build2", "bars": 8, "energy": 4, "job": "C# minor build and a pivot to A minor", "focus": "arp + snare roll", "texture": ["piano arp", "piano lead", "bass", "drums"]},
+    {"name": "Drop2", "bars": 32, "energy": 5, "job": "final A-minor lift; highest register and densest piano", "focus": "piano lead", "texture": ["piano lead", "piano arp", "piano chord", "piano low", "strings", "bass", "drums"]},
+    {"name": "Outro", "bars": 24, "energy": 2, "job": "recall in A minor, break down, close on A", "focus": "piano", "texture": ["piano lead", "piano arp", "strings", "bass"]}
+  ],
+  "motif": {
+    "name": "M",
+    "bars": 2,
+    "identity": "G#4-D#5-C#5-B4-A#4-G#4 | F#4-G#4-A#4-B4; a fifth leap down through a semitone neighbour to the tonic, then a rising answer",
+    "transformations": [
+      {"operation": "transpose", "detail": "-3 st to F minor for B1 and Break1"},
+      {"operation": "transpose", "detail": "+5 st to C# minor for Break2 and Build2"},
+      {"operation": "transpose", "detail": "+1 st to A minor for Drop2 and Outro"},
+      {"operation": "transpose", "detail": "+12 st for the last eight bars of Drop2"},
+      {"operation": "reverse", "detail": "retrograde for answers and the break"},
+      {"operation": "stretch", "detail": "augmentation x2 for Break1; diminution x1/2 for Build1"}
+    ]
+  },
+  "harmony": {
+    "plan": [
+      "G#m9 | D#m9 | E6 | F# | C#m9 | D#7b9 | G#m9 | D#7b9",
+      "Fm9 | Dbmaj9 | Bbm9 | C7b9 (F Dorian D in the melody)",
+      "C#m9 | G#m9 | A6 | B | F#m9 | G#7b9",
+      "Am9 | Em9 | Fmaj9 | G | Dm9 | E7b9"
+    ],
+    "rhythm": "one chord per bar; 8-bar cycles; harmonic rhythm doubles in Build1/Build2",
+    "notes": "The same motif is transposed with each key; the chord plan supports its strong beats."
+  },
+  "instrumentation": [
+    {"role": "lead", "asset": "ConcertPiano", "register": "C#4-G#6"},
+    {"role": "arp", "asset": "FeltPiano", "register": "G#2-G#5"},
+    {"role": "chord", "asset": "ConcertPiano", "register": "G#2-G#4"},
+    {"role": "low", "asset": "ConcertPiano", "register": "G#1-G#3"},
+    {"role": "pad", "asset": "StringPadSlow", "register": "G#2-G#4"},
+    {"role": "bass", "asset": "VitalRift", "register": "G#1-G#2"},
+    {"role": "kick", "asset": "KickBody", "register": "low"},
+    {"role": "snare", "asset": "SnareDesign", "register": "mid"},
+    {"role": "hat", "asset": "HatDesign", "register": "high"},
+    {"role": "clap", "asset": "ClapDesign", "register": "mid"},
+    {"role": "ride", "asset": "RideCymbal", "register": "high"},
+    {"role": "crash", "asset": "CrashCymbal", "register": "high"}
+  ],
+  "production": {
+    "targetLufs": -14,
+    "truePeakDbtp": -1,
+    "space": "one hall send for piano/strings; short room on drums; delay throw on the last drop",
+    "dynamicBrief": "intro/breaks sparse, A half-time, drops full, outro thins to piano"
+  },
+  "constraints": [
+    "the lead stays between C#4 and G#6",
+    "the motif appears in G# minor, F minor, C# minor and A minor",
+    "four piano tracks are audible in Drop1 and Drop2",
+    "no section longer than 8 bars without a piano texture or register change",
+    "176 bars total; the final WAV is -14 LUFS +/- 0.5 and at most -1 dBTP"
+  ],
+  "nonGoals": [
+    "not an official remix and no sampled reference audio",
+    "no vocal and no third-party loops"
+  ]
+}
+
+

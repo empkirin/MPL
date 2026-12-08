@@ -98,6 +98,9 @@ should preserve; MPL is the reference implementation used to test those claims.
 - `mplc` — check, report, build, analyze, master, AST dump, demo targets.
 - `mpl_lab` — observe, verify, validate, manifest, render, stats, knowledge, context
   (and optional model adapter commands).
+- **Creation playbook** — a model-agnostic method for composing in MPL: staged workflow,
+  verified idioms, genre profiles, a design gate and a symbolic score report. See
+  [playbook/README.md](playbook/README.md).
 - **MPL Studio** — a local-first React/CodeMirror 6 editor, browser and Tauri 2 desktop,
   with live diagnostics, build-and-play, waveform and loudness inspection.
   See [web/README.md](web/README.md).
@@ -199,6 +202,7 @@ bench/                  benchmark tasks, baselines and results
 knowledge/v1/           music knowledge catalog
 lcp/                    frozen experiment contexts
 projects/               full-length works written in MPL
+playbook/               model-agnostic music-creation workflow, idioms, examples, tools
 web/                    MPL Studio (React + CodeMirror 6 + Tauri 2)
 player/                 standalone browser player for rendered pieces
 lcp/                    frozen Language Context Packages for model experiments
@@ -225,6 +229,7 @@ golden IR/MIDI/WAV artifacts. The `mpl_architecture_independence` CTest asserts 
 | Document | Contents |
 |---|---|
 | [docs/README.md](docs/README.md) | documentation index — start here |
+| [playbook/README.md](playbook/README.md) | creation playbook: workflow, skills, idioms, report tool |
 | [CHANGELOG.md](CHANGELOG.md) | release history and known limitations per release |
 | [docs/language-spec.md](docs/language-spec.md) | normative language specification |
 | [docs/grammar.ebnf](docs/grammar.ebnf) | grammar |
@@ -265,6 +270,24 @@ build/Release/mplc build projects/vesperline/vesperline.mpl -o out/vesperline
 
 `examples/` holds shorter, faster-to-build programs used by the tests and by MPL Studio's
 example browser.
+
+## Creating music with an agent
+
+The language is only one part of making a piece. If you are asking an AI agent (or a
+human) to compose, arrange or produce in MPL, start with
+[`playbook/README.md`](playbook/README.md). The playbook supplies:
+
+- a staged workflow with gates (`brief → design → motif → composition → arrangement →
+  production → evaluation`);
+- verified idioms and a current language card, because the frozen `lcp/` fixtures
+  describe language 0.3.0;
+- role cards that separate composing, arranging, engineering and criticism;
+- `playbook/tools/mpl_report.py`, which compiles a program and prints a symbolic digest
+  (form, material reuse, derivation, ranges, density, harmony, audio analysis);
+- a worked 16-bar example in [`playbook/works/demo-artcore/`](playbook/works/demo-artcore/).
+
+The repository-level agent contract is [`AGENTS.md`](AGENTS.md). The playbook is
+optional for language/compiler work; it is the required route for music creation.
 
 ## Paper and theory
 

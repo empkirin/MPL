@@ -2,9 +2,9 @@
 name = "mpl_studio"
 version = "0.1.0"
 description = "MPL Studio — local music programming editor"
-authors = ["lcr-yeyan"]
+authors = ["empkirin"]
 license = "GPL-3.0-or-later"
-repository = "https://github.com/lcr-yeyan/MPL"
+repository = "https://github.com/empkirin/MPL"
 edition = "2021"
 
 [lib]

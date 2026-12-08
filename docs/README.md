@@ -131,7 +131,21 @@ longer examples. They are honest engineering notebooks, not papers.
 | [intro-outro-study.md](intro-outro-study.md) | intro/outro pattern study |
 | [drop-ab-test.md](drop-ab-test.md) | controlled drop A/B |
 
-## 9. Project policy
+## 9. Creation playbook
+
+The playbook is the model-agnostic route from a brief to a piece. It is not a language
+spec; it is the working method around the language.
+
+| Document | Status | Contents |
+| --- | --- | --- |
+| [../playbook/README.md](../playbook/README.md) | v0.1 | method, map and principles |
+| [../playbook/workflow.md](../playbook/workflow.md) | v0.1 | stages, gates, local-edit protocol |
+| [../playbook/context/language.md](../playbook/context/language.md) | v0.1 | current language 0.4.0 card and LCP corrections |
+| [../playbook/context/idioms.md](../playbook/context/idioms.md) | v0.1 | verified patterns with intent |
+| [../playbook/skills/critique.md](../playbook/skills/critique.md) | v0.1 | four-level evaluation |
+| [reports/playbook-audit.md](reports/playbook-audit.md) | 2026-12-06 | why the playbook exists; evidence and next experiment |
+
+## 10. Project policy
 
 | Document | Contents |
 | --- | --- |

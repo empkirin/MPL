@@ -3,12 +3,12 @@
   "private": true,
   "version": "0.1.0",
   "description": "Local-first editor for the MPL music production language",
-  "author": "lcr-yeyan",
+  "author": "empkirin",
   "license": "GPL-3.0-or-later",
-  "homepage": "https://github.com/lcr-yeyan/MPL",
+  "homepage": "https://github.com/empkirin/MPL",
   "repository": {
     "type": "git",
-    "url": "https://github.com/lcr-yeyan/MPL.git",
+    "url": "https://github.com/empkirin/MPL.git",
     "directory": "web"
   },
   "type": "module",

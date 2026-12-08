@@ -1,0 +1,91 @@
+{
+  "format": "mpl.creative-design",
+  "version": 1,
+  "title": "Untitled sketch (replace)",
+  "timing": {
+    "tempoBpm": 150,
+    "meter": "4/4",
+    "key": "F# minor",
+    "bars": 16,
+    "targetSeconds": 26
+  },
+  "form": [
+    {
+      "name": "Intro",
+      "bars": 2,
+      "energy": 1,
+      "job": "state a motif fragment and the room",
+      "focus": "piano",
+      "texture": ["piano", "pad"]
+    },
+    {
+      "name": "A",
+      "bars": 6,
+      "energy": 3,
+      "job": "state the motif and its answer, establish the groove",
+      "focus": "piano motif",
+      "texture": ["piano", "pad", "bass", "kick", "hat"]
+    },
+    {
+      "name": "B",
+      "bars": 6,
+      "energy": 5,
+      "job": "develop the motif, add the counterline and full drums",
+      "focus": "lead + counterline",
+      "texture": ["piano", "lead", "strings", "bass", "drums"]
+    },
+    {
+      "name": "Outro",
+      "bars": 2,
+      "energy": 2,
+      "job": "recall the motif and resolve to the tonic",
+      "focus": "piano",
+      "texture": ["piano", "pad"]
+    }
+  ],
+  "motif": {
+    "name": "M",
+    "bars": 2,
+    "identity": "short-short-long rhythm; rising leap then stepwise descent to the fifth",
+    "transformations": [
+      {
+        "operation": "transpose",
+        "detail": "+12 st for the peak; keep rhythm and contour"
+      },
+      {
+        "operation": "reverse",
+        "detail": "retrograde for the answer; keep the pitch set"
+      }
+    ]
+  },
+  "harmony": {
+    "plan": ["F#m9", "Dmaj9", "Bm9", "C#7b9"],
+    "rhythm": "2 bars per chord; the last chord holds through the turnaround",
+    "notes": "Melody first; strong-beat notes must be chord tones or declared tensions."
+  },
+  "instrumentation": [
+    {"role": "lead", "asset": "ConcertPiano", "register": "F#4-C#6"},
+    {"role": "pad", "asset": "StringPadSlow", "register": "F#3-F#4"},
+    {"role": "bass", "asset": "VitalRift", "register": "F#1-F#2"},
+    {"role": "kick", "asset": "KickBody", "register": "low"},
+    {"role": "snare", "asset": "SnareDesign", "register": "mid"},
+    {"role": "hat", "asset": "HatDesign", "register": "high"}
+  ],
+  "production": {
+    "targetLufs": -14,
+    "truePeakDbtp": -1,
+    "space": "one hall send; one delay throw on the peak",
+    "dynamicBrief": "intro and outro sparse; B is the loudest and widest"
+  },
+  "constraints": [
+    "the lead stays between F#4 and C#6",
+    "the opening motif returns in the outro",
+    "no section exceeds 6 bars of the same four-chord loop",
+    "the final WAV is -14 LUFS +/- 0.5 and at most -1 dBTP"
+  ],
+  "nonGoals": [
+    "not a full 3-minute production; this is a 16-bar study",
+    "no vocal, no sampled reference material"
+  ],
+  "notes": "Copy this file to playbook/works/<slug>/02-design.json and replace every value. Validate with: python playbook/tools/mpl_report.py design <file>"
+}

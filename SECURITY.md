@@ -14,7 +14,7 @@ endpoint, but only when you ask it to and only if a provider key is configured.
 ## Reporting a vulnerability
 
 Please **do not** open a public issue for a security problem. Report it privately
-through GitHub's [private vulnerability reporting](https://github.com/lcr-yeyan/MPL/security/advisories/new)
+through GitHub's [private vulnerability reporting](https://github.com/empkirin/MPL/security/advisories/new)
 (Security → Advisories → Report a vulnerability).
 
 Include:
